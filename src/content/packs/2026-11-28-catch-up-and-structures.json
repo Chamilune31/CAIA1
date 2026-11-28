@@ -1,0 +1,371 @@
+{
+  "id": "2026-11-28-catch-up-and-structures",
+  "added": "2026-11-28",
+  "title": "Targeted review: waterfalls, structures and thin subtopics",
+  "questions": [
+    {
+      "id": "q-20261128-01",
+      "topic": "intro",
+      "tag": "Risk measures",
+      "level": 2,
+      "q": "A fund's last four monthly returns are +4%, −2%, +6% and −4%. Using a target return of 0% and dividing by the total number of observations, its downside deviation is closest to:",
+      "options": [
+        "2.24%",
+        "4.12%",
+        "3.16%",
+        "1.00%"
+      ],
+      "answer": 0,
+      "explain": "Only returns below the target count: $(-2)^2 + (-4)^2 = 20$. Divide by all 4 observations and take the square root: $\\sqrt{20/4} = \\sqrt{5} \\approx$ **2.24%**. 4.12% is the ordinary standard deviation, which also penalizes upside moves; 3.16% divides by the 2 negative observations only, which overstates downside risk under this convention.",
+      "calc": true
+    },
+    {
+      "id": "q-20261128-02",
+      "topic": "intro",
+      "tag": "Factor models",
+      "level": 2,
+      "q": "A multifactor model gives an expected return of $E(R) = R_f + \\beta_{\\text{mkt}}\\lambda_{\\text{mkt}} + \\beta_{\\text{size}}\\lambda_{\\text{size}} + \\beta_{\\text{value}}\\lambda_{\\text{value}}$. The risk-free rate is 2%, the factor premiums are 5% (market), 2% (size) and 3% (value), and the fund's exposures are 1.1, 0.4 and −0.3. The expected return is closest to:",
+      "options": [
+        "7.4%",
+        "9.2%",
+        "8.3%",
+        "5.4%"
+      ],
+      "answer": 0,
+      "explain": "$2\\% + 1.1(5\\%) + 0.4(2\\%) - 0.3(3\\%) = 2 + 5.5 + 0.8 - 0.9 =$ **7.4%**. 9.2% ignores the sign of the value exposure and adds 0.9% instead of subtracting it. A negative beta to a factor with a positive premium lowers expected return.",
+      "calc": true
+    },
+    {
+      "id": "q-20261128-03",
+      "topic": "intro",
+      "tag": "Portfolio",
+      "level": 2,
+      "q": "An investor adds a small allocation of an alternative asset whose volatility is higher than the existing portfolio's but whose correlation with it is close to zero. The most likely immediate effect on total portfolio volatility is that it:",
+      "options": [
+        "Falls or barely changes, because diversification offsets the asset's own higher volatility",
+        "Rises in proportion to the asset's higher volatility",
+        "Rises because any riskier asset increases portfolio risk",
+        "Is unaffected, because correlation does not matter for small weights"
+      ],
+      "answer": 0,
+      "explain": "Portfolio variance depends on covariances, not just stand-alone volatility. With near-zero correlation and a small weight, the covariance term is tiny and the added variance (weight squared times variance) is small, so total volatility usually falls. Saying it must rise confuses stand-alone risk with marginal contribution to risk."
+    },
+    {
+      "id": "q-20261128-04",
+      "topic": "real",
+      "tag": "Prepayment",
+      "level": 2,
+      "q": "A mortgage pool prepays at 150% of the PSA benchmark. Under 100% PSA, the CPR starts at 0.2% in month 1 and rises by 0.2% per month until it reaches 6% in month 30. The pool's annualized CPR in month 18 is closest to:",
+      "options": [
+        "5.4%",
+        "3.6%",
+        "9.0%",
+        "6.0%"
+      ],
+      "answer": 0,
+      "explain": "At 100% PSA, month 18 gives $18 \\times 0.2\\% = 3.6\\%$. At 150% PSA, multiply by 1.5: $3.6\\% \\times 1.5 =$ **5.4%**. 3.6% forgets the 150% speed; 9.0% applies 1.5 to the 6% plateau, which is only reached from month 30.",
+      "calc": true
+    },
+    {
+      "id": "q-20261128-05",
+      "topic": "real",
+      "tag": "Securitization",
+      "level": 2,
+      "q": "A USD 200 million mortgage pool is split into a senior tranche of USD 160 million, a mezzanine tranche of USD 25 million and an equity tranche of USD 15 million. Losses are allocated bottom-up. If cumulative pool losses reach USD 30 million, the mezzanine tranche loses what percentage of its principal?",
+      "options": [
+        "60%",
+        "100%",
+        "15%",
+        "0%"
+      ],
+      "answer": 0,
+      "explain": "The equity tranche absorbs the first USD 15 million and is wiped out. The remaining USD 15 million hits the mezzanine tranche: $15/25 =$ **60%**. 15% is the loss rate of the whole pool ($30/200$), which ignores how tranching concentrates losses on the junior pieces.",
+      "calc": true
+    },
+    {
+      "id": "q-20261128-06",
+      "topic": "real",
+      "tag": "Intellectual property",
+      "level": 2,
+      "q": "An investor buys the royalty rights to an established catalogue of film and music titles. Which statement best describes the expected return profile?",
+      "options": [
+        "Cash flows that depend mainly on consumer demand for the content, with low correlation to the business cycle and a tendency to decay as titles age",
+        "Fixed contractual cash flows that behave like a high-grade bond",
+        "Returns driven mainly by commodity prices and inflation",
+        "Returns that track equity markets closely because royalties are paid by listed companies"
+      ],
+      "answer": 0,
+      "explain": "Royalties on intellectual property depend on how often the works are consumed, which is largely unrelated to economic cycles, but income usually declines over time as content ages (unless a title is revived). Treating it as a fixed-income asset ignores that royalty payments are not contractually fixed amounts."
+    },
+    {
+      "id": "q-20261128-07",
+      "topic": "hf",
+      "tag": "Structure",
+      "level": 3,
+      "q": "A hedge fund manager sets up an onshore limited partnership and an offshore corporation that both invest in a single master fund. Which investors typically use the offshore corporate feeder?",
+      "options": [
+        "Non-US investors and US tax-exempt investors, such as endowments, which use the corporation as a blocker against unrelated business taxable income",
+        "US taxable individuals, who prefer it for its lower personal tax rate",
+        "Only the manager's own capital, to separate it from client money",
+        "Investors who want daily liquidity, since offshore feeders have no redemption limits"
+      ],
+      "answer": 0,
+      "explain": "The offshore corporation is the natural vehicle for non-US investors, and it also blocks unrelated business taxable income (UBTI) that leverage would otherwise pass through to US tax-exempt investors. US taxable investors normally use the onshore partnership, which passes income through to them; liquidity terms are set at the master level and are not looser offshore."
+    },
+    {
+      "id": "q-20261128-08",
+      "topic": "hf",
+      "tag": "Structure",
+      "level": 2,
+      "q": "Compared with investing in a hedge fund's commingled vehicle, an institution that invests through a separately managed account (SMA) mainly gains:",
+      "options": [
+        "Full position-level transparency and control over the assets, at the cost of more operational work",
+        "Access to the manager's returns with lower management fees in every case",
+        "Protection from the manager's strategy risk",
+        "The ability to avoid all legal and custody costs"
+      ],
+      "answer": 0,
+      "explain": "In an SMA the assets sit in the investor's own account, so the investor sees every position and can stop the mandate quickly, which reduces fraud and liquidity risk. It does not remove strategy risk, and SMAs usually add operational costs (custody, legal, monitoring) rather than eliminating them."
+    },
+    {
+      "id": "q-20261128-09",
+      "topic": "hf",
+      "tag": "Classification",
+      "level": 2,
+      "q": "A fund buys undervalued stocks and shorts overvalued ones, with net exposure that moves between 30% and 70% long depending on the manager's view. It is best classified as:",
+      "options": [
+        "Equity long/short, an equity hedge (directional) strategy",
+        "Equity market neutral, a relative value strategy",
+        "Merger arbitrage, an event-driven strategy",
+        "Global macro, a directional macro strategy"
+      ],
+      "answer": 0,
+      "explain": "A persistent and varying net long exposure means the fund keeps meaningful market beta, which is the hallmark of equity long/short. Market neutral funds aim for net and beta exposure close to zero, so a 30–70% net long book does not qualify."
+    },
+    {
+      "id": "q-20261128-10",
+      "topic": "pd",
+      "tag": "Merton model",
+      "level": 3,
+      "q": "A firm's assets are worth USD 100 million with an expected return of 8% and a volatility of 25%. Its debt, due in one year, has a face value of USD 70 million. Using the Merton framework, the distance to default $\\frac{\\ln(V/D) + (\\mu - \\sigma^2/2)T}{\\sigma\\sqrt{T}}$ is closest to:",
+      "options": [
+        "1.62",
+        "1.43",
+        "1.87",
+        "1.20"
+      ],
+      "answer": 0,
+      "explain": "$\\ln(100/70) = 0.3567$; drift term $0.08 - 0.25^2/2 = 0.0488$; sum $0.4054$; divide by $0.25 \\times \\sqrt{1}$: **1.62** standard deviations. 1.43 drops the drift term; 1.87 adds $\\sigma^2/2$ instead of subtracting it. A larger distance to default means a lower probability of default.",
+      "calc": true
+    },
+    {
+      "id": "q-20261128-11",
+      "topic": "pd",
+      "tag": "Mezzanine",
+      "level": 2,
+      "q": "A mezzanine loan of USD 20 million pays a 12% cash coupon plus 3% payment-in-kind (PIK) interest, compounded annually and added to principal. With no repayments, the principal outstanding after 3 years is closest to:",
+      "options": [
+        "USD 21.9 million",
+        "USD 21.8 million",
+        "USD 30.4 million",
+        "USD 27.2 million"
+      ],
+      "answer": 0,
+      "explain": "Only the PIK portion accrues to principal: $20 \\times 1.03^3 = 21.85$, so about **USD 21.9 million**. USD 21.8 million uses simple interest ($20 \\times 1.09$) and ignores compounding; USD 30.4 million wrongly compounds the cash coupon too, although cash interest is paid out each year.",
+      "calc": true
+    },
+    {
+      "id": "q-20261128-12",
+      "topic": "pe",
+      "tag": "Fund structure",
+      "level": 2,
+      "q": "A USD 500 million PE fund charges 2% per year on committed capital during a 5-year investment period, then 1.5% per year on invested capital of USD 300 million for the remaining 5 years. Total management fees over the fund's 10-year life are:",
+      "options": [
+        "USD 72.5 million",
+        "USD 100 million",
+        "USD 80 million",
+        "USD 50 million"
+      ],
+      "answer": 0,
+      "explain": "Years 1–5: $2\\% \\times 500 \\times 5 = 50$. Years 6–10: $1.5\\% \\times 300 \\times 5 = 22.5$. Total **USD 72.5 million**. USD 100 million assumes 2% on commitments for all 10 years and ignores both the fee step-down and the switch to invested capital.",
+      "calc": true
+    },
+    {
+      "id": "q-20261128-13",
+      "topic": "pe",
+      "tag": "Waterfall",
+      "level": 3,
+      "q": "LPs contributed USD 200 million and the fund has distributed USD 300 million in total. The preferred return owed to LPs amounts to USD 40 million. The GP's carried interest is 20% with a 100% (full) catch-up. Under a whole-of-fund waterfall, the GP's total carried interest is:",
+      "options": [
+        "USD 20 million",
+        "USD 12 million",
+        "USD 8 million",
+        "USD 28 million"
+      ],
+      "answer": 0,
+      "explain": "Profit is $300 - 200 = 100$. LPs get capital back, then the USD 40 million preferred return. The full catch-up pays the GP 100% until it has 20% of profits so far: $x = 0.2(40 + x)$, so $x = 10$. The last USD 50 million is split 80/20, giving the GP 10 more. Total **USD 20 million** = 20% of all profits. USD 12 million is 20% of profits above the hurdle only ($0.2 \\times 60$), which is what happens with no catch-up.",
+      "calc": true
+    },
+    {
+      "id": "q-20261128-14",
+      "topic": "ethics",
+      "tag": "Partnership",
+      "level": 2,
+      "q": "An allocator learns that a long-standing manager has had a key portfolio manager leave. The manager proactively calls the allocator, explains the impact and offers a waiver of the lockup. Under the CAIA Ethical Principles, this behaviour best illustrates:",
+      "options": [
+        "Treating the client relationship as a long-term partnership based on candour and shared interests",
+        "A breach of confidentiality toward the departing employee",
+        "Compliance with a legal minimum that requires no further reflection",
+        "A conflict of interest that must be disclosed to the regulator"
+      ],
+      "answer": 0,
+      "explain": "Volunteering bad news and offering terms that protect the client's interests reflects the partnership principle: relationships built on trust and openness rather than on what the contract strictly requires. Calling it a legal minimum misses the point — a principles-based framework asks for more than the minimum."
+    },
+    {
+      "id": "q-20261128-15",
+      "topic": "ethics",
+      "tag": "Continuous improvement",
+      "level": 1,
+      "q": "A risk officer notices that the firm's valuation policy for private credit has not been reviewed since the firm entered the asset class. Under the CAIA Ethical Principles, the most appropriate response is to:",
+      "options": [
+        "Propose a review of the policy so that practices keep pace with the firm's activities and industry standards",
+        "Leave the policy unchanged because it was approved by senior management",
+        "Wait until an auditor raises the issue",
+        "Apply public-bond valuation rules, since all credit is the same"
+      ],
+      "answer": 0,
+      "explain": "The principles expect professionals and firms to keep improving their knowledge and processes as markets and activities change. Deferring to the original approval or waiting for an auditor treats ethics as box-ticking rather than as an ongoing professional responsibility."
+    },
+    {
+      "id": "q-20261128-16",
+      "topic": "ethics",
+      "tag": "Ethics & stakeholders",
+      "level": 2,
+      "q": "A pension fund's investment staff consider a strategy that would raise short-term returns but is likely to harm beneficiaries' long-term interests and the fund's reputation. An ethical decision under the CAIA framework should primarily weigh:",
+      "options": [
+        "The interests of all affected stakeholders, especially the beneficiaries to whom duties are owed, not just the short-term return",
+        "Only the expected return, since performance is the staff's sole mandate",
+        "Only whether the strategy is legal in the fund's jurisdiction",
+        "The preferences of the external managers who would run the strategy"
+      ],
+      "answer": 0,
+      "explain": "Ethical behaviour looks at the effects of a decision on everyone involved, with priority on the beneficiaries the fund serves. Legality is necessary but not sufficient, and external managers' preferences create a conflict of interest rather than a guide."
+    },
+    {
+      "id": "q-20261128-17",
+      "topic": "digital",
+      "tag": "Valuation",
+      "level": 2,
+      "q": "A cryptocurrency has a network value (market capitalization) of USD 600 billion and an average daily on-chain transaction volume of USD 10 billion. Its NVT ratio is:",
+      "options": [
+        "60",
+        "0.017",
+        "6,000",
+        "1.67"
+      ],
+      "answer": 0,
+      "explain": "NVT = network value ÷ daily transaction volume $= 600/10 =$ **60**. It works like a P/E ratio: a high NVT suggests the network is valued richly relative to the economic activity it settles. 0.017 inverts the ratio.",
+      "calc": true
+    },
+    {
+      "id": "q-20261128-18",
+      "topic": "digital",
+      "tag": "Custody",
+      "level": 2,
+      "q": "An institution holds crypto assets in a 2-of-3 multisignature wallet, with keys held by the institution, its custodian and a backup provider. The main benefit of this setup is that:",
+      "options": [
+        "No single compromised or lost key is enough to move or lose the assets",
+        "Transactions settle faster than with a single key",
+        "The assets earn staking rewards automatically",
+        "The blockchain can reverse transactions signed in error"
+      ],
+      "answer": 0,
+      "explain": "Any two of the three keys are needed to sign, so a thief with one key cannot move funds and the loss of one key does not lock the assets forever. Multisig does not make settlement faster or reversible — blockchain transactions remain final once confirmed."
+    },
+    {
+      "id": "q-20261128-19",
+      "topic": "digital",
+      "tag": "Tokens",
+      "level": 1,
+      "q": "A token that gives its holders voting rights over changes to a DeFi protocol's parameters, such as fees, is best described as a:",
+      "options": [
+        "Governance token",
+        "Stablecoin",
+        "Non-fungible token",
+        "Wrapped token"
+      ],
+      "answer": 0,
+      "explain": "Governance tokens give holders a vote on protocol decisions. A stablecoin targets a stable value and an NFT represents a unique asset; neither is defined by voting rights."
+    }
+  ],
+  "cards": [
+    {
+      "id": "c-20261128-01",
+      "topic": "intro",
+      "front": "Downside deviation",
+      "back": "The square root of the average squared shortfall below a target return; only returns below the target count. It is the risk measure in the denominator of the Sortino ratio.",
+      "hint": "Upside surprises are not risk."
+    },
+    {
+      "id": "c-20261128-02",
+      "topic": "intro",
+      "front": "Multifactor expected return",
+      "back": "Expected return equals the risk-free rate plus the sum of each factor exposure (beta) multiplied by that factor's risk premium."
+    },
+    {
+      "id": "c-20261128-03",
+      "topic": "real",
+      "front": "PSA prepayment benchmark",
+      "back": "A standard prepayment curve: CPR starts at 0.2% in month 1, rises 0.2% per month and levels off at 6% from month 30. A pool at 150% PSA prepays 1.5 times faster at every month.",
+      "hint": "0.2% a month up to 6% at month 30."
+    },
+    {
+      "id": "c-20261128-04",
+      "topic": "real",
+      "front": "Sequential-pay structure",
+      "back": "A securitization in which losses are absorbed from the most junior tranche upward and principal is repaid from the most senior tranche downward."
+    },
+    {
+      "id": "c-20261128-05",
+      "topic": "hf",
+      "front": "Blocker corporation (offshore feeder)",
+      "back": "An offshore corporate vehicle that stops leverage-related unrelated business taxable income (UBTI) from flowing through to US tax-exempt investors such as endowments."
+    },
+    {
+      "id": "c-20261128-06",
+      "topic": "pd",
+      "front": "Distance to default",
+      "back": "In the Merton framework, the number of standard deviations by which expected asset value exceeds the default point (face value of debt) at the horizon. Higher means a lower probability of default."
+    },
+    {
+      "id": "c-20261128-07",
+      "topic": "pe",
+      "front": "Full (100%) catch-up",
+      "back": "After LPs receive their preferred return, the GP takes 100% of distributions until it has received its full carried interest share of all profits; then profits are split normally (e.g. 80/20)."
+    },
+    {
+      "id": "c-20261128-08",
+      "topic": "pe",
+      "front": "Management fee step-down",
+      "back": "The reduction in a PE fund's management fee after the investment period, often by lowering the rate and/or charging it on invested rather than committed capital."
+    },
+    {
+      "id": "c-20261128-09",
+      "topic": "digital",
+      "front": "Multisignature (multisig) wallet",
+      "back": "A wallet that requires several private keys (e.g. 2 of 3) to authorize a transaction, so no single key can move the assets."
+    },
+    {
+      "id": "c-20261128-10",
+      "topic": "digital",
+      "front": "Governance token",
+      "back": "A token that gives holders voting rights over a protocol's rules, such as fees or upgrades."
+    },
+    {
+      "id": "c-20261128-11",
+      "topic": "real",
+      "front": "Royalty income",
+      "back": "Payments received for the use of intellectual property (music, films, patents, brands); they depend on usage, are weakly linked to the business cycle and usually decay as the asset ages."
+    }
+  ]
+}
