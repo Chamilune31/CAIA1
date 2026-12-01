@@ -1,0 +1,418 @@
+{
+  "id": "2026-12-01-indices-recovery-defi",
+  "added": "2026-12-01",
+  "title": "Targeted review: real estate indices, recovery and DeFi lending",
+  "fiches": [
+    {
+      "id": "rea-indices",
+      "topic": "real",
+      "title": "Real Estate Indices and Return Measurement",
+      "subtitle": "Appraisal-based, transaction-based and listed indices, and how to read their returns.",
+      "minutes": 8,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Real estate trades rarely and privately, so there is no single observable price series. Each family of index answers the question “what is real estate worth?” in a different way, and each one leaves fingerprints on the return statistics you compute from it."
+        },
+        { "t": "h", "text": "Three families of index" },
+        {
+          "t": "table",
+          "head": ["Family", "How values are set", "Typical behaviour"],
+          "rows": [
+            ["Appraisal-based (e.g. NCREIF NPI, NFI-ODCE)", "Periodic appraisals of a fixed set of properties", "Smooth, lagged, low measured volatility, positive autocorrelation"],
+            ["Transaction-based", "Prices of properties that actually sold, adjusted for quality (repeat-sales or hedonic methods)", "More timely and more volatile, but noisy when few deals close"],
+            ["Listed (REIT indices)", "Daily share prices of real estate companies", "Timely, volatile, includes equity-market sentiment and the REIT's own leverage"]
+          ]
+        },
+        { "t": "h", "text": "Splitting the total return" },
+        {
+          "t": "formula",
+          "tex": "R_{\\text{total}} = \\underbrace{\\frac{\\text{NOI}}{V_0}}_{\\text{income}} + \\underbrace{\\frac{V_1 - V_0 - \\text{CapEx}}{V_0}}_{\\text{appreciation}}",
+          "label": "Income and appreciation returns",
+          "note": "NOI is net operating income over the period; capital expenditure is subtracted from the value change so that money spent on the building is not counted as appreciation."
+        },
+        {
+          "t": "example",
+          "title": "One property, one year",
+          "lines": [
+            "Value at the start: USD 100 million; value at the end: USD 103 million; NOI received: USD 4.5 million; no capital expenditure.",
+            "Income return: $4.5 / 100 = 4.5\\%$. Appreciation return: $3 / 100 = 3.0\\%$.",
+            "Total return: $4.5\\% + 3.0\\% = 7.5\\%$."
+          ]
+        },
+        { "t": "h", "text": "NPI versus ODCE" },
+        {
+          "list": [
+            "The NPI tracks individual properties held by institutional investors and is reported **unlevered**, before fees.",
+            "The NFI-ODCE tracks open-end diversified core **funds**: returns include the funds' moderate leverage and can be reported before or after fees.",
+            "To compare a levered fund index with an unlevered property index, de-lever it: $R_U = \\frac{E}{V} R_L + \\frac{D}{V} r_d$."
+          ],
+          "t": "list"
+        },
+        {
+          "t": "trap",
+          "text": "A low standard deviation from an appraisal-based index does not mean private real estate is low risk. Smoothing understates volatility and correlation with equities, and inflates the Sharpe ratio. Unsmooth the series before comparing it with REITs or stocks."
+        },
+        {
+          "t": "tip",
+          "text": "Over short horizons REITs behave partly like equities; over multi-year horizons REIT returns and private real estate returns converge much more closely once leverage and the appraisal lag are accounted for."
+        },
+        {
+          "t": "recap",
+          "text": "Appraisal indices are smooth and late, transaction indices are timely but noisy, REIT indices are timely but levered and equity-flavoured. Total return = income return + appreciation return, and fund indices must be de-levered before being compared with property indices."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-20261201-01",
+      "topic": "real",
+      "tag": "Index returns",
+      "level": 2,
+      "q": "A property is appraised at USD 100 million at the start of the year and USD 103 million at the end. It produced net operating income of USD 4.5 million and required no capital expenditure. Its income return and total return are closest to:",
+      "options": [
+        "4.5% and 7.5%",
+        "3.0% and 7.5%",
+        "4.5% and 3.0%",
+        "7.5% and 10.5%"
+      ],
+      "answer": 0,
+      "explain": "Income return $= 4.5/100 =$ **4.5%**; appreciation return $= (103-100)/100 = 3.0\\%$; total return $= 4.5\\% + 3.0\\% =$ **7.5%**. The tempting “3.0% and 7.5%” swaps the two components: 3.0% is the appreciation return, not the income return.",
+      "calc": true
+    },
+    {
+      "id": "q-20261201-02",
+      "topic": "real",
+      "tag": "Portfolio role",
+      "level": 2,
+      "q": "Measured over quarterly returns, REIT indices show a much higher correlation with equities than appraisal-based private real estate indices. Over long multi-year horizons, the two real estate series are most likely to:",
+      "options": [
+        "Track each other far more closely, because both ultimately reflect the same property cash flows",
+        "Diverge further, because REITs are equity securities and private property is not",
+        "Show zero correlation, because appraisals remove all market information",
+        "Become perfectly correlated with equities as well"
+      ],
+      "answer": 0,
+      "explain": "Short-horizon differences are driven by appraisal smoothing and lag on the private side and by equity-market sentiment on the REIT side. Over long horizons those effects wash out and both series reflect the **same underlying property income and values**. Saying they diverge further confuses the vehicle (a listed share) with the economic exposure (buildings)."
+    },
+    {
+      "id": "q-20261201-03",
+      "topic": "real",
+      "tag": "Real estate",
+      "level": 3,
+      "q": "An open-end core real estate fund reports a levered annual return of 9%. It is financed with 25% debt (debt-to-value) at an interest cost of 4%. To compare it with an unlevered property index, its approximate unlevered return is:",
+      "options": [
+        "7.75%",
+        "10.67%",
+        "6.75%",
+        "5.00%"
+      ],
+      "answer": 0,
+      "explain": "De-lever with value weights: $R_U = \\frac{E}{V}R_L + \\frac{D}{V}r_d = 0.75(9\\%) + 0.25(4\\%) = 6.75\\% + 1.00\\% =$ **7.75%**. 6.75% forgets that the debt-financed part of the assets also earns a return (here the 4% paid to lenders). 10.67% applies the leverage formula in the wrong direction, adding leverage instead of removing it.",
+      "calc": true
+    },
+    {
+      "id": "q-20261201-04",
+      "topic": "pd",
+      "tag": "Recovery",
+      "level": 3,
+      "q": "A company emerges from Chapter 11 with an enterprise value of USD 300 million. Claims are: senior secured USD 200 million, senior unsecured USD 150 million and subordinated USD 100 million. Under strict absolute priority, the recovery rate on the senior unsecured claims is closest to:",
+      "options": [
+        "66.7%",
+        "100%",
+        "0%",
+        "33.3%"
+      ],
+      "answer": 0,
+      "explain": "Senior secured claims are paid in full first (USD 200 million). USD 100 million remains for USD 150 million of senior unsecured claims: $100/150 =$ **66.7%**. Subordinated holders receive nothing. The senior unsecured class is the **fulcrum security**, the class that is partly paid and typically receives the new equity. 33.3% is the loss rate, not the recovery rate.",
+      "calc": true
+    },
+    {
+      "id": "q-20261201-05",
+      "topic": "pd",
+      "tag": "Loans vs bonds",
+      "level": 2,
+      "q": "Short-term interest rates rise sharply. Compared with a fixed-coupon high-yield bond of the same issuer, a typical leveraged loan is most likely to:",
+      "options": [
+        "Lose much less market value from the rate move, because its coupon resets to the higher reference rate",
+        "Lose more value, because loans are less liquid than bonds",
+        "Gain value, because loans are senior secured",
+        "Lose the same value, because both have the same credit risk"
+      ],
+      "answer": 0,
+      "explain": "Leveraged loans pay a **floating** coupon (reference rate plus a spread) that resets every few months, so their interest-rate duration is close to zero. The fixed-coupon bond's price must fall to offer the new market yield. Seniority affects recovery in default, not sensitivity to interest rates; and the higher coupon raises the borrower's interest burden, which is a credit risk to watch."
+    },
+    {
+      "id": "q-20261201-06",
+      "topic": "pd",
+      "tag": "Credit models",
+      "level": 2,
+      "q": "A reduced-form model assumes a borrower's default intensity (hazard rate) is a constant 3% per year. The probability that the borrower defaults at some point within the next five years is closest to:",
+      "options": [
+        "13.9%",
+        "15.0%",
+        "3.0%",
+        "86.1%"
+      ],
+      "answer": 0,
+      "explain": "Survival probability $= e^{-\\lambda T} = e^{-0.03 \\times 5} = e^{-0.15} \\approx 0.861$. Cumulative default probability $= 1 - 0.861 \\approx$ **13.9%**. 15.0% simply multiplies 3% by 5, which ignores that a borrower can only default once (it overstates the probability); 86.1% is the survival probability.",
+      "calc": true
+    },
+    {
+      "id": "q-20261201-07",
+      "topic": "pd",
+      "tag": "Structured credit",
+      "level": 2,
+      "q": "A CLO fails its junior overcollateralization (OC) test after several loans in the pool are downgraded to CCC and carried at a haircut. The most likely immediate consequence is that:",
+      "options": [
+        "Interest that would have gone to the junior and equity tranches is diverted to pay down the senior notes until the test is cured",
+        "The CLO is liquidated and all tranches are repaid at par",
+        "The equity tranche receives extra distributions to compensate for higher risk",
+        "The senior tranche's coupon is suspended so that the equity can be protected"
+      ],
+      "answer": 0,
+      "explain": "Coverage tests protect the senior notes. When an OC test fails, the waterfall **redirects cash flow** away from the subordinated tranches and uses it to amortize the most senior notes, rebuilding overcollateralization. The equity tranche is first to lose its cash flow, not the one that gains; liquidation is not the automatic result of a test failure."
+    },
+    {
+      "id": "q-20261201-08",
+      "topic": "pe",
+      "tag": "J-curve",
+      "level": 3,
+      "q": "A private equity fund finances its first investments with a subscription credit line and calls capital from limited partners only months later. Compared with calling capital immediately, the most likely effect on the fund's reported performance is:",
+      "options": [
+        "A higher early IRR, with a slightly lower multiple because of the interest paid on the line",
+        "A lower IRR and a higher multiple",
+        "No change in either IRR or multiple, because the same deals are made",
+        "A deeper and longer J-curve"
+      ],
+      "answer": 0,
+      "explain": "Delaying contributions shortens the time LP capital is at work, which **raises the IRR** and makes the J-curve shallower. The interest cost of the facility slightly reduces total distributions, so the multiple (TVPI or MOIC) is a little **lower**. Saying nothing changes ignores that IRR is sensitive to the timing of cash flows, which is why many LPs ask for performance both with and without the line."
+    },
+    {
+      "id": "q-20261201-09",
+      "topic": "pe",
+      "tag": "Growth equity",
+      "level": 2,
+      "q": "Compared with an early-stage venture capital investment, the risk that most distinguishes a growth equity investment is typically:",
+      "options": [
+        "Execution risk in scaling a proven business model, rather than technology or product risk",
+        "Refinancing risk from heavy acquisition debt",
+        "The risk that no market exists for the product",
+        "Exposure to the borrower's default, as in a senior loan"
+      ],
+      "answer": 0,
+      "explain": "Growth equity targets companies with proven products and revenues that need capital to expand, so the main question is whether management can **execute the expansion** (new markets, hiring, operations). Whether a market exists at all is the classic early-stage VC risk. Heavy acquisition debt is a feature of buyouts; growth deals usually use little or no leverage."
+    },
+    {
+      "id": "q-20261201-10",
+      "topic": "digital",
+      "tag": "Bitcoin",
+      "level": 1,
+      "q": "New miners join the Bitcoin network and total hashing power rises by 30%. Over the following weeks, the average time between blocks is kept near ten minutes mainly because:",
+      "options": [
+        "The protocol periodically raises the mining difficulty to reflect the higher hashing power",
+        "The block reward is cut in half whenever hashing power rises",
+        "Validators who propose blocks too quickly are slashed",
+        "Exchanges limit the number of transactions that can be submitted"
+      ],
+      "answer": 0,
+      "explain": "Every 2,016 blocks (about two weeks) Bitcoin recalculates the **difficulty** of the proof-of-work puzzle so that blocks keep arriving roughly every ten minutes. Halvings follow a fixed schedule (every 210,000 blocks) and do not respond to hashing power; slashing belongs to proof-of-stake networks."
+    },
+    {
+      "id": "q-20261201-11",
+      "topic": "digital",
+      "tag": "DeFi",
+      "level": 3,
+      "q": "On a DeFi lending protocol, an investor deposits ether worth USD 15,000 and borrows USD 10,000 of a stablecoin. The protocol's liquidation threshold is 80%: the position can be liquidated once the debt exceeds 80% of the collateral's value. By roughly how much can the price of ether fall before liquidation becomes possible?",
+      "options": [
+        "16.7%",
+        "33.3%",
+        "20.0%",
+        "26.7%"
+      ],
+      "answer": 0,
+      "explain": "Liquidation occurs when $0.8 \\times \\text{collateral} < 10{,}000$, i.e. collateral below $10{,}000 / 0.8 =$ USD 12,500. From USD 15,000, that is a fall of $1 - 12{,}500/15{,}000 =$ **16.7%**. 33.3% is the fall that would make the collateral equal to the debt, ignoring the threshold buffer; 20% is simply $1 - 0.8$.",
+      "calc": true
+    },
+    {
+      "id": "q-20261201-12",
+      "topic": "ethics",
+      "tag": "Principal–agent",
+      "level": 2,
+      "q": "An endowment worries that a private equity general partner will pursue asset growth and fee income rather than returns. Which fund term most directly reduces this principal–agent problem?",
+      "options": [
+        "A meaningful GP commitment of its own capital to the fund, alongside carried interest paid only after LPs receive their capital and preferred return",
+        "A higher management fee, so that the GP has the resources to do thorough due diligence",
+        "Quarterly reporting of the fund's NAV without independent valuation",
+        "A longer investment period, so that the GP is not rushed to deploy capital"
+      ],
+      "answer": 0,
+      "explain": "Agency costs fall when the agent's payoff moves with the principal's. A sizeable **GP commitment** puts the manager's own money at risk, and a whole-of-fund carry behind a preferred return pays the GP only for performance. A higher management fee does the opposite: it rewards asset gathering regardless of results."
+    },
+    {
+      "id": "q-20261201-13",
+      "topic": "ethics",
+      "tag": "Ethics & stakeholders",
+      "level": 2,
+      "q": "A real estate manager can raise a fund's reported returns by deferring essential safety maintenance in tenants' buildings, saving costs this year. Considering all stakeholders, the most appropriate response is to:",
+      "options": [
+        "Carry out the maintenance, because a fiduciary should not raise reported returns by shifting risk and harm onto tenants and future investors",
+        "Defer the maintenance, because the duty is owed only to the fund's investors",
+        "Defer the maintenance but disclose it in a footnote to the annual report",
+        "Ask tenants to vote on whether the maintenance should be done"
+      ],
+      "answer": 0,
+      "explain": "Ethical conduct considers the interests of everyone affected by an investment decision, not only short-term reported performance. Deferring safety work harms tenants and also hurts **long-term** investor value through deterioration and liability. Disclosure alone does not make a harmful action acceptable."
+    },
+    {
+      "id": "q-20261201-14",
+      "topic": "intro",
+      "tag": "Hypothesis testing",
+      "level": 2,
+      "q": "A manager's monthly alpha over 36 months has a mean of 0.5% and a standard deviation of 2.0%. Using a two-tailed test at the 5% level (critical value about 1.96), the manager's alpha is:",
+      "options": [
+        "Not statistically significant, with a t-statistic of 1.5",
+        "Statistically significant, with a t-statistic of 9.0",
+        "Statistically significant, with a t-statistic of 2.5",
+        "Not statistically significant, with a t-statistic of 0.25"
+      ],
+      "answer": 0,
+      "explain": "$t = \\frac{\\bar{\\alpha}}{s / \\sqrt{n}} = \\frac{0.5}{2.0/\\sqrt{36}} = \\frac{0.5}{0.333} =$ **1.5**, which is below 1.96, so the null hypothesis of zero alpha cannot be rejected. 0.25 divides the mean by the standard deviation without scaling by $\\sqrt{n}$; failing to reject is not proof that alpha is zero, only that the evidence is insufficient.",
+      "calc": true
+    },
+    {
+      "id": "q-20261201-15",
+      "topic": "intro",
+      "tag": "Correlation",
+      "level": 2,
+      "q": "A portfolio holds 80% in equities (volatility 16%) and 20% in an alternative asset (volatility 20%). The correlation between them is 0.2. The portfolio's volatility is closest to:",
+      "options": [
+        "14.2%",
+        "16.8%",
+        "12.9%",
+        "20.0%"
+      ],
+      "answer": 0,
+      "explain": "$\\sigma_p^2 = 0.8^2(16^2) + 0.2^2(20^2) + 2(0.8)(0.2)(0.2)(16)(20) = 163.84 + 16 + 20.48 = 200.32$, so $\\sigma_p = \\sqrt{200.32} \\approx$ **14.2%**. 16.8% is the weighted average of the volatilities, which is correct only if the correlation is +1; adding a riskier but weakly correlated asset still lowers total volatility below that of equities alone.",
+      "calc": true
+    },
+    {
+      "id": "q-20261201-16",
+      "topic": "intro",
+      "tag": "Liquidity terms",
+      "level": 2,
+      "q": "A hedge fund has a one-year soft lockup with a 3% early redemption fee, followed by quarterly redemptions on 60 days' notice. An investor who wants to redeem eight months after subscribing:",
+      "options": [
+        "Can redeem at the next quarterly date after giving notice, but pays the 3% fee to the fund",
+        "Cannot redeem at all until the year is over",
+        "Can redeem immediately without any fee, because the lockup is soft",
+        "Must wait for the fund's gate to be lifted"
+      ],
+      "answer": 0,
+      "explain": "A **soft** lockup allows early exit subject to a penalty, here 3%, which is usually paid into the fund to protect remaining investors. A **hard** lockup would forbid redemption entirely during the first year. Notice periods and redemption dates still apply, and a gate is a separate fund-level limit on total withdrawals."
+    },
+    {
+      "id": "q-20261201-17",
+      "topic": "hf",
+      "tag": "Volatility",
+      "level": 3,
+      "q": "A hedge fund buys a variance swap with a vega notional of USD 100,000 and a strike of 20 (volatility points). Realized volatility over the life of the swap is 25. The payoff to the fund is closest to:",
+      "options": [
+        "USD 562,500",
+        "USD 500,000",
+        "USD 225,000",
+        "USD 1,125,000"
+      ],
+      "answer": 0,
+      "explain": "Variance notional $= \\frac{\\text{vega notional}}{2K} = \\frac{100{,}000}{2 \\times 20} = 2{,}500$. Payoff $= 2{,}500 \\times (25^2 - 20^2) = 2{,}500 \\times 225 =$ **USD 562,500**. USD 500,000 treats the swap as linear in volatility ($100{,}000 \\times 5$); the convexity of variance means the long position gains more than that when volatility rises.",
+      "calc": true
+    },
+    {
+      "id": "q-20261201-18",
+      "topic": "hf",
+      "tag": "Macro",
+      "level": 2,
+      "q": "A macro fund runs a currency carry trade: long a high-yielding emerging-market currency funded by a low-yielding currency. The scenario most likely to cause a large loss is:",
+      "options": [
+        "A sudden global flight to safety, in which investors sell high-yielding currencies and buy funding currencies",
+        "A period of low volatility in which interest rate differentials stay stable",
+        "A gradual rise in the interest rate of the high-yielding currency",
+        "Uncovered interest rate parity failing to hold, as it often does in calm periods"
+      ],
+      "answer": 0,
+      "explain": "Carry trades earn a steady rate differential but are exposed to **crash risk**: in risk-off episodes the high-yield currency can fall sharply while the funding currency rallies, wiping out months of carry. The persistent failure of uncovered interest parity in calm markets is the source of the carry profit, not of losses."
+    }
+  ],
+  "cards": [
+    {
+      "id": "c-20261201-01",
+      "topic": "real",
+      "front": "NFI-ODCE index",
+      "back": "An index of open-end diversified core real estate funds. Unlike the property-level NPI, its returns include the funds' moderate leverage (and can be reported net of fees), so it must be de-levered before comparison with unlevered property returns."
+    },
+    {
+      "id": "c-20261201-02",
+      "topic": "real",
+      "front": "Transaction-based real estate index",
+      "back": "An index built from prices of properties that actually sold, adjusted for differences in quality with repeat-sales or hedonic methods. More timely and more volatile than appraisal-based indices, but noisy when few deals close.",
+      "hint": "Real sales, not valuers' opinions."
+    },
+    {
+      "id": "c-20261201-03",
+      "topic": "real",
+      "front": "Income return vs. appreciation return",
+      "back": "Income return is net operating income divided by beginning value; appreciation return is the change in value (net of capital expenditure) divided by beginning value. Their sum is the property's total return."
+    },
+    {
+      "id": "c-20261201-04",
+      "topic": "pe",
+      "front": "Subscription credit line",
+      "back": "A short-term bank facility, secured by LPs' uncalled commitments, that a fund draws on before calling capital. It delays contributions, which raises early IRR and flattens the J-curve, while its interest cost slightly lowers the multiple."
+    },
+    {
+      "id": "c-20261201-05",
+      "topic": "digital",
+      "front": "Difficulty adjustment",
+      "back": "Bitcoin's automatic recalibration, every 2,016 blocks, of how hard the proof-of-work puzzle is, so that blocks keep arriving about every ten minutes whatever the total hashing power.",
+      "hint": "More miners → harder puzzle, same block pace."
+    },
+    {
+      "id": "c-20261201-06",
+      "topic": "digital",
+      "front": "Liquidation threshold (DeFi lending)",
+      "back": "The loan-to-collateral ratio at which an overcollateralized DeFi loan can be liquidated. Once debt exceeds this share of the collateral's market value, anyone can repay part of the debt and seize collateral at a discount."
+    },
+    {
+      "id": "c-20261201-07",
+      "topic": "pd",
+      "front": "Floating-rate coupon",
+      "back": "A coupon equal to a reference rate (such as SOFR) plus a fixed spread, reset periodically. It gives leveraged loans and most direct loans near-zero interest-rate duration, while rising rates increase the borrower's interest burden."
+    },
+    {
+      "id": "c-20261201-08",
+      "topic": "pd",
+      "front": "Excess spread",
+      "back": "In a CLO or other securitization, the difference between the interest earned on the collateral pool and the interest paid on the notes plus expenses. It is the first cushion against losses and the main source of equity tranche cash flow."
+    },
+    {
+      "id": "c-20261201-09",
+      "topic": "pd",
+      "front": "Debt-for-equity swap",
+      "back": "A restructuring in which creditors, usually holders of the fulcrum security, give up all or part of their claims in exchange for ownership of the reorganized company."
+    },
+    {
+      "id": "c-20261201-10",
+      "topic": "hf",
+      "front": "Variance notional",
+      "back": "The amount paid per unit of variance in a variance swap, equal to the vega notional divided by twice the strike volatility. Payoff = variance notional × (realized volatility² − strike²).",
+      "hint": "Vega notional ÷ (2 × strike)."
+    },
+    {
+      "id": "c-20261201-11",
+      "topic": "intro",
+      "front": "Soft lockup vs. hard lockup",
+      "back": "A hard lockup forbids redemptions during the initial period; a soft lockup allows them but charges an early redemption fee, usually paid into the fund to protect remaining investors."
+    }
+  ]
+}
