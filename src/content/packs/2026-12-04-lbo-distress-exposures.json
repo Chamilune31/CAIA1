@@ -1,0 +1,388 @@
+{
+  "id": "2026-12-04-lbo-distress-exposures",
+  "added": "2026-12-04",
+  "title": "Targeted review: LBO returns, distressed claims and exposures",
+  "questions": [
+    {
+      "id": "q-20261204-01",
+      "topic": "intro",
+      "tag": "Alpha vs beta",
+      "level": 2,
+      "q": "The risk-free rate is 3%, the market returned 9% and a fund with a beta of 1.2 returned 11.5% over the same year. The fund's Jensen's alpha is closest to:",
+      "options": [
+        "1.3%",
+        "2.5%",
+        "8.5%",
+        "-0.5%"
+      ],
+      "answer": 0,
+      "explain": "CAPM required return $= 3\\% + 1.2 \\times (9\\% - 3\\%) = 10.2\\%$. Alpha $= 11.5\\% - 10.2\\% =$ **1.3%**. The tempting 2.5% simply subtracts the market return and ignores that a beta of 1.2 deserves more than the market return.",
+      "calc": true
+    },
+    {
+      "id": "q-20261204-02",
+      "topic": "intro",
+      "tag": "Performance ratios",
+      "level": 2,
+      "q": "A fund earned 10% with a volatility of 15%. The risk-free rate is 2% and the market portfolio has a volatility of 12%. The fund's M² (Modigliani–Modigliani) return is closest to:",
+      "options": [
+        "8.4%",
+        "10.0%",
+        "12.0%",
+        "6.4%"
+      ],
+      "answer": 0,
+      "explain": "Sharpe ratio $= (10\\% - 2\\%)/15\\% = 0.533$. M² levers or de-levers the fund to the market's volatility: $2\\% + 0.533 \\times 12\\% =$ **8.4%**. 12.0% scales the excess return the wrong way ($8\\% \\times 15/12$); 6.4% forgets to add back the risk-free rate.",
+      "calc": true
+    },
+    {
+      "id": "q-20261204-03",
+      "topic": "intro",
+      "tag": "Distributions",
+      "level": 2,
+      "q": "A hedge fund's monthly returns show an excess kurtosis of 3 and a skewness close to zero. Compared with a normal distribution of the same mean and volatility, the fund's returns have:",
+      "options": [
+        "More observations near the mean and more extreme outcomes in both tails",
+        "Fewer extreme outcomes in both tails",
+        "A longer left tail only",
+        "A higher mean return"
+      ],
+      "answer": 0,
+      "explain": "Positive excess kurtosis (leptokurtosis) means a taller peak **and** fatter tails, so a normal-based VaR understates the probability of large losses. A longer left tail only would be negative skewness, which is not the case here (skewness ≈ 0); kurtosis says nothing about the mean."
+    },
+    {
+      "id": "q-20261204-04",
+      "topic": "intro",
+      "tag": "Structures",
+      "level": 2,
+      "q": "Compared with investing through a commingled hedge fund, the main advantage of a separately managed account (SMA) for a large investor is:",
+      "options": [
+        "Full transparency and control, because the assets are held in the investor's own name",
+        "Lower minimum investment and lower operational burden",
+        "Access to the manager's side pockets",
+        "Elimination of the manager's incentive fee"
+      ],
+      "answer": 0,
+      "explain": "In an SMA the investor owns the account, sees every position and can stop the mandate quickly, which reduces fraud and liquidity risk. The trade-off is the opposite of the tempting answer: SMAs need large minimums and more operational work (custody, legal set-up, monitoring)."
+    },
+    {
+      "id": "q-20261204-05",
+      "topic": "real",
+      "tag": "Term structure",
+      "level": 3,
+      "q": "A commodity trades at a spot price of USD 80. The continuously compounded risk-free rate is 4% and storage costs are 2% per year (continuous). The one-year futures price is USD 78. The implied convenience yield is closest to:",
+      "options": [
+        "8.5%",
+        "3.5%",
+        "6.0%",
+        "2.5%"
+      ],
+      "answer": 0,
+      "explain": "With $F = S e^{(r + c - y)T}$: $y = r + c - \\ln(F/S) = 0.06 - \\ln(78/80) = 0.06 + 0.0253 \\approx$ **8.5%**. 3.5% adds $\\ln(F/S)$ instead of subtracting it. A futures price below spot (backwardation) despite positive carry costs signals a large convenience yield.",
+      "calc": true
+    },
+    {
+      "id": "q-20261204-06",
+      "topic": "real",
+      "tag": "Mortgages",
+      "level": 2,
+      "q": "A USD 1 million, 30-year fully amortizing mortgage carries a fixed rate of 6% with monthly payments of about USD 5,995.51. The outstanding balance after 10 years is closest to:",
+      "options": [
+        "USD 836,857",
+        "USD 666,667",
+        "USD 1,000,000",
+        "USD 1,438,921"
+      ],
+      "answer": 0,
+      "explain": "The balance is the present value of the 240 remaining payments at $0.5\\%$ per month: $5{,}995.51 \\times \\frac{1 - 1.005^{-240}}{0.005} \\approx$ **USD 836,857**. USD 666,667 assumes straight-line principal repayment, but early payments are mostly interest, so principal falls slowly at first. USD 1,438,921 is the undiscounted sum of remaining payments.",
+      "calc": true
+    },
+    {
+      "id": "q-20261204-07",
+      "topic": "real",
+      "tag": "Valuation",
+      "level": 2,
+      "q": "A property's net operating income next year is expected to be USD 6 million and to grow at 2% per year forever. Investors require an 8% return. Using the constant-growth model, the property's value is closest to:",
+      "options": [
+        "USD 100 million",
+        "USD 75 million",
+        "USD 60 million",
+        "USD 300 million"
+      ],
+      "answer": 0,
+      "explain": "Value $= \\text{NOI}_1/(r - g) = 6/(0.08 - 0.02) =$ **USD 100 million**, which implies a cap rate of 6% ($r - g$). USD 75 million divides by the required return and ignores growth; the cap rate is the required return **minus** growth.",
+      "calc": true
+    },
+    {
+      "id": "q-20261204-08",
+      "topic": "real",
+      "tag": "Infrastructure",
+      "level": 2,
+      "q": "A government signs a 25-year public–private partnership for a new toll road. Instead of collecting tolls, the private operator receives fixed availability payments as long as the road is open and maintained to standard. Compared with a demand-based concession, the operator mainly avoids:",
+      "options": [
+        "Traffic (demand) risk",
+        "Construction risk",
+        "Operating and maintenance risk",
+        "Counterparty risk on the government"
+      ],
+      "answer": 0,
+      "explain": "Availability payments do not depend on how many vehicles use the road, so traffic risk stays with the government. The operator still bears construction and operating risk (payments are cut if the road is unavailable) and now takes counterparty risk on the government — so that last option is a risk it **gains**, not one it avoids."
+    },
+    {
+      "id": "q-20261204-09",
+      "topic": "hf",
+      "tag": "Equity long/short",
+      "level": 3,
+      "q": "An equity long/short fund with USD 100 million of capital holds USD 150 million of long positions with an average beta of 1.1 and USD 70 million of short positions with an average beta of 0.9. Its beta-adjusted net exposure is closest to:",
+      "options": [
+        "102%",
+        "80%",
+        "220%",
+        "228%"
+      ],
+      "answer": 0,
+      "explain": "Beta-adjusted net $= 150\\% \\times 1.1 - 70\\% \\times 0.9 = 165\\% - 63\\% =$ **102%**. The plain net exposure is $150\\% - 70\\% = 80\\%$, which understates market risk here because the longs are higher-beta than the shorts. 220% is gross exposure.",
+      "calc": true
+    },
+    {
+      "id": "q-20261204-10",
+      "topic": "hf",
+      "tag": "Merger arbitrage",
+      "level": 2,
+      "q": "An acquirer offers 0.6 of its shares for each target share. The acquirer trades at USD 50 and the target at USD 27. An arbitrageur buys 10,000 target shares and hedges the deal. How many acquirer shares should be shorted, and what gross profit is captured if the deal closes on these terms?",
+      "options": [
+        "6,000 shares; USD 30,000",
+        "10,000 shares; USD 30,000",
+        "6,000 shares; USD 18,000",
+        "16,667 shares; USD 30,000"
+      ],
+      "answer": 0,
+      "explain": "Short $10{,}000 \\times 0.6 =$ **6,000** acquirer shares. Each target share converts into USD 30 of acquirer stock ($0.6 \\times 50$), so the spread is USD 3 per share and the gross profit is $10{,}000 \\times 3 =$ **USD 30,000** (an 11.1% spread on USD 27). Shorting 10,000 shares ignores the exchange ratio and leaves the position unhedged.",
+      "calc": true
+    },
+    {
+      "id": "q-20261204-11",
+      "topic": "hf",
+      "tag": "Data biases",
+      "level": 2,
+      "q": "A hedge fund database only keeps funds that are still reporting. Relative to the true population of funds, the average return and volatility computed from this database are most likely:",
+      "options": [
+        "Overstated return and understated volatility",
+        "Understated return and overstated volatility",
+        "Overstated return and overstated volatility",
+        "Unbiased, because each fund reports its own returns"
+      ],
+      "answer": 0,
+      "explain": "This is survivorship bias: funds that stopped reporting were mostly poor performers or closed after large losses, so dropping them lifts the average return and removes many volatile, failed track records. The tempting “unbiased” answer ignores that the **selection** of which funds remain is linked to performance."
+    },
+    {
+      "id": "q-20261204-12",
+      "topic": "hf",
+      "tag": "Convertible arbitrage",
+      "level": 3,
+      "q": "A convertible arbitrage fund is long convertible bonds and short the issuers' shares, delta-hedged. Which scenario is most damaging to the strategy?",
+      "options": [
+        "Credit spreads widen sharply while prime brokers cut leverage and convertibles become hard to sell",
+        "Realized stock volatility rises well above the implied volatility paid",
+        "The issuers' share prices drift slowly upward",
+        "Interest rates are unchanged over the year"
+      ],
+      "answer": 0,
+      "explain": "Convertible arbitrage is exposed to credit, liquidity and funding risk: in 2005 and 2008, wider spreads and forced deleveraging pushed convertibles far below fair value. Higher realized volatility actually **helps** a long-gamma, delta-hedged position because rebalancing locks in gains."
+    },
+    {
+      "id": "q-20261204-13",
+      "topic": "pd",
+      "tag": "Distressed debt",
+      "level": 3,
+      "q": "A company in Chapter 11 has an estimated enterprise value of USD 300 million. Its claims are: DIP loan USD 50 million, senior secured debt USD 150 million, senior unsecured bonds USD 200 million and subordinated notes USD 100 million. Under absolute priority, which class is the fulcrum security and what does it recover?",
+      "options": [
+        "Senior unsecured bonds, 50%",
+        "Senior unsecured bonds, 75%",
+        "Senior secured debt, 100%",
+        "Subordinated notes, 0%"
+      ],
+      "answer": 0,
+      "explain": "Value is used in order: DIP USD 50m (paid in full), senior secured USD 150m (paid in full), leaving USD 100m for USD 200m of unsecured bonds → **50%** recovery. The unsecured bonds are where value runs out, so they are the **fulcrum** and will likely receive the new equity. 75% forgets the super-priority DIP loan; the subordinated notes are out of the money, not the fulcrum.",
+      "calc": true
+    },
+    {
+      "id": "q-20261204-14",
+      "topic": "pd",
+      "tag": "Bankruptcy",
+      "level": 2,
+      "q": "In a US Chapter 11 case, a “cram-down” refers to:",
+      "options": [
+        "The court confirming a reorganization plan even though a class of creditors voted against it",
+        "Creditors forcing the company into Chapter 7 liquidation",
+        "Senior lenders seizing collateral before the filing",
+        "The debtor raising new money with super-priority status"
+      ],
+      "answer": 0,
+      "explain": "A cram-down lets the court impose a plan on a dissenting class, provided legal tests are met (for example, the class is treated fairly and receives at least what it would get in liquidation). Raising super-priority new money is DIP financing, a different mechanism."
+    },
+    {
+      "id": "q-20261204-15",
+      "topic": "pd",
+      "tag": "Covenants",
+      "level": 2,
+      "q": "A loan agreement states that the borrower may not issue additional debt if, after the issuance, its debt/EBITDA ratio would exceed 4.5x. This is best described as:",
+      "options": [
+        "An incurrence covenant",
+        "A maintenance covenant",
+        "A cross-default clause",
+        "A payment-in-kind toggle"
+      ],
+      "answer": 0,
+      "explain": "The test is triggered only when the borrower **takes an action** (issuing debt), so it is an incurrence covenant — typical of high-yield bonds and covenant-lite loans. A maintenance covenant would be tested every quarter regardless of what the borrower does, giving lenders earlier warning."
+    },
+    {
+      "id": "q-20261204-16",
+      "topic": "pe",
+      "tag": "LBO",
+      "level": 3,
+      "q": "A sponsor buys a company for 8× EBITDA of USD 50 million, financed with 60% debt. Five years later it sells at 9× EBITDA of USD 70 million, with net debt of USD 140 million at exit. Ignoring fees and interim cash flows, the equity multiple (MOIC) and IRR are closest to:",
+      "options": [
+        "3.06x and 25.1%",
+        "3.06x and 41.3%",
+        "2.06x and 15.6%",
+        "1.58x and 9.5%"
+      ],
+      "answer": 0,
+      "explain": "Entry: EV $= 8 \\times 50 = 400$, equity $= 40\\% \\times 400 = 160$. Exit: EV $= 9 \\times 70 = 630$, equity $= 630 - 140 = 490$. MOIC $= 490/160 =$ **3.06x**; IRR $= 3.0625^{1/5} - 1 \\approx$ **25.1%**. 41.3% divides the 206% gain by five years and ignores compounding; 1.58x compares enterprise values and ignores leverage.",
+      "calc": true
+    },
+    {
+      "id": "q-20261204-17",
+      "topic": "pe",
+      "tag": "Exits",
+      "level": 2,
+      "q": "A buyout fund runs a “dual-track” exit for a portfolio company. This means the GP:",
+      "options": [
+        "Prepares an IPO and a sale process at the same time, then chooses the better outcome",
+        "Sells half the stake in an IPO and keeps the other half",
+        "Exits through a secondary buyout to a fund it also manages",
+        "Distributes the company's shares in kind to LPs"
+      ],
+      "answer": 0,
+      "explain": "Running an IPO filing and an auction to strategic or financial buyers in parallel creates competition and keeps an alternative if markets turn. Selling part of the stake at listing is just a partial IPO exit; a sale to another fund of the same GP raises conflicts and is not what “dual-track” means."
+    },
+    {
+      "id": "q-20261204-18",
+      "topic": "ethics",
+      "tag": "Risk management",
+      "level": 2,
+      "q": "A credit fund offers monthly redemptions but invests mainly in private loans that can take a year to sell. The portfolio manager has never analysed how the fund would meet a wave of redemptions. Which CAIA Ethical Principle is she most clearly falling short of?",
+      "options": [
+        "Professional work, which calls for a holistic understanding of the risks borne",
+        "Partnership, which calls for treating clients as partners",
+        "Collaboration, which calls for peer review",
+        "Continued learning, which calls for ongoing education"
+      ],
+      "answer": 0,
+      "explain": "Professional work includes understanding risks comprehensively — here the liquidity mismatch between redemption terms and assets — and judging how the portfolio behaves under stress. Partnership is about how the professional relates to clients, not about analysing the portfolio's risks."
+    },
+    {
+      "id": "q-20261204-19",
+      "topic": "ethics",
+      "tag": "Continuous improvement",
+      "level": 2,
+      "q": "An investment committee realises that a manager it hired missed obvious warning signs about the fund's valuation practices. Which response best fits the CAIA Ethical Principles?",
+      "options": [
+        "Review what went wrong, share the lessons with the team and update the due diligence process",
+        "Keep the episode confidential to protect the committee's reputation",
+        "Replace the manager quietly and make no other change",
+        "Blame the consultant who recommended the manager and move on"
+      ],
+      "answer": 0,
+      "explain": "The principles ask professionals to own mistakes and keep improving (continued learning, high standards of practice): a post-mortem that feeds back into the process prevents a repeat. Replacing the manager without learning anything fixes one case but leaves the flawed process in place."
+    },
+    {
+      "id": "q-20261204-20",
+      "topic": "digital",
+      "tag": "Allocation",
+      "level": 3,
+      "q": "A portfolio puts 98% in a diversified 60/40 mix (volatility 10%) and 2% in bitcoin (volatility 70%), with a correlation of 0.2 between them. Bitcoin's share of total portfolio variance is closest to:",
+      "options": [
+        "4.5%",
+        "2.0%",
+        "13.8%",
+        "0.4%"
+      ],
+      "answer": 0,
+      "explain": "Portfolio variance $= 0.98^2(0.10)^2 + 0.02^2(0.70)^2 + 2(0.98)(0.02)(0.2)(0.10)(0.70) = 0.010349$ (volatility ≈ 10.2%). Bitcoin's contribution $= 0.02 \\times [0.02 \\times 0.49 + 0.98 \\times 0.2 \\times 0.10 \\times 0.70] = 0.000470$, i.e. **4.5%** of variance. The 2.0% answer is its capital weight: a highly volatile asset takes a risk share more than twice its weight.",
+      "calc": true
+    }
+  ],
+  "cards": [
+    {
+      "id": "c-20261204-01",
+      "topic": "pd",
+      "front": "Incurrence covenant",
+      "back": "A covenant tested only when the borrower takes a specific action (issuing debt, paying a dividend, selling assets). Typical of high-yield bonds and covenant-lite loans; gives lenders later warning than a maintenance covenant.",
+      "hint": "Triggered by an action, not by the calendar."
+    },
+    {
+      "id": "c-20261204-02",
+      "topic": "pd",
+      "front": "Cram-down",
+      "back": "Court confirmation of a Chapter 11 reorganization plan over the objection of a dissenting creditor class, provided the plan is fair to that class and gives it at least its liquidation value."
+    },
+    {
+      "id": "c-20261204-03",
+      "topic": "pd",
+      "front": "Cross-default clause",
+      "back": "A loan provision stating that a default on another debt obligation of the borrower also counts as a default under this loan, letting lenders act before they are left behind."
+    },
+    {
+      "id": "c-20261204-04",
+      "topic": "pe",
+      "front": "Dual-track exit",
+      "back": "Preparing an IPO and a trade-sale process in parallel, then choosing the route that offers the better price or certainty. Creates competition among buyers and a fallback if markets close."
+    },
+    {
+      "id": "c-20261204-05",
+      "topic": "real",
+      "front": "Availability payment",
+      "back": "A fixed payment by a public authority to a PPP operator for keeping an asset (road, hospital) available and up to standard, regardless of usage. Shifts demand risk to the government; the operator keeps construction and operating risk.",
+      "hint": "Paid for being open, not for being used."
+    },
+    {
+      "id": "c-20261204-06",
+      "topic": "real",
+      "front": "Interest-only mortgage",
+      "back": "A loan on which the borrower pays only interest during the term, so the full principal is due at maturity (a balloon). Lower payments but higher refinancing risk than a fully amortizing loan."
+    },
+    {
+      "id": "c-20261204-07",
+      "topic": "real",
+      "front": "Implied convenience yield",
+      "back": "The convenience yield backed out of observed spot and futures prices: $y = r + c - \\ln(F/S)/T$. A high value (often with backwardation) signals scarce inventories."
+    },
+    {
+      "id": "c-20261204-08",
+      "topic": "hf",
+      "front": "Beta-adjusted net exposure",
+      "back": "Long exposure × beta of longs minus short exposure × beta of shorts, as a percentage of capital. A better gauge of market risk than plain net exposure when longs and shorts have different betas."
+    },
+    {
+      "id": "c-20261204-09",
+      "topic": "hf",
+      "front": "130/30 fund",
+      "back": "A long/short equity fund that is 130% long and 30% short, keeping 100% net exposure. Lets the manager express negative views beyond simply underweighting a stock.",
+      "hint": "Net stays at 100%."
+    },
+    {
+      "id": "c-20261204-10",
+      "topic": "intro",
+      "front": "M² (Modigliani–Modigliani measure)",
+      "back": "The return a fund would have earned if levered or de-levered to the market's volatility: $R_f + \\text{Sharpe} \\times \\sigma_m$. Ranks funds exactly like the Sharpe ratio but in return units."
+    },
+    {
+      "id": "c-20261204-11",
+      "topic": "digital",
+      "front": "Risk contribution",
+      "back": "The share of portfolio variance coming from one holding: weight × covariance of the holding with the portfolio, divided by portfolio variance. Small weights in very volatile assets can carry a much larger share of risk."
+    }
+  ]
+}
