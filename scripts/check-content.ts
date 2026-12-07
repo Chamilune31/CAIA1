@@ -47,8 +47,14 @@ const checkBlocks = (blocks: any[], where: string) => {
     if (!BLOCKS.includes(b.t)) return err(w, `unknown block type "${b.t}"`)
     if (b.t === 'formula') tex(w, b.tex)
     if (['h', 'p', 'tip', 'trap', 'recap'].includes(b.t)) inline(w, b.text)
-    if (b.t === 'list') (b.items ?? []).forEach((x: string) => inline(w, x))
-    if (b.t === 'example') (b.lines ?? []).forEach((x: string) => inline(w, x))
+    if (b.t === 'list') {
+      if (!Array.isArray(b.items) || !b.items.length) return err(w, 'list without "items" array')
+      b.items.forEach((x: string) => inline(w, x))
+    }
+    if (b.t === 'example') {
+      if (!Array.isArray(b.lines) || !b.lines.length) return err(w, 'example without "lines" array')
+      b.lines.forEach((x: string) => inline(w, x))
+    }
     if (b.t === 'table') {
       if (!b.head?.length) err(w, 'table without header')
       b.rows?.forEach((r: string[]) => r.length !== b.head.length && err(w, 'table row has the wrong length'))

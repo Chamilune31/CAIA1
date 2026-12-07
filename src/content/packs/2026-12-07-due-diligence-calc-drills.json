@@ -1,0 +1,390 @@
+{
+  "id": "2026-12-07-due-diligence-calc-drills",
+  "added": "2026-12-07",
+  "title": "Targeted review: due diligence, risk scaling and thin subtopics",
+  "fiches": [
+    {
+      "id": "hf-due-diligence",
+      "topic": "hf",
+      "title": "Hedge Fund Due Diligence",
+      "subtitle": "Investment versus operational due diligence, what to verify and the red flags that end a review.",
+      "minutes": 7,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Due diligence is the process an allocator follows before (and after) committing capital to a manager. It has two halves that answer different questions: **investment due diligence** asks whether the manager has a real, repeatable edge; **operational due diligence** asks whether the money and the reported numbers are safe and real. A fund can pass one and fail the other."
+        },
+        {
+          "t": "h",
+          "text": "Two halves of the review"
+        },
+        {
+          "t": "table",
+          "head": ["", "Investment due diligence", "Operational due diligence"],
+          "rows": [
+            ["Core question", "Is there a sustainable source of return?", "Are assets, valuations and processes trustworthy?"],
+            ["Typical work", "Strategy and edge, return attribution, risk limits, style consistency, team and capacity", "Custody and cash controls, valuation policy, administrator and auditor, compliance, IT and business continuity"],
+            ["Failure looks like", "Disappointing or drifting performance", "Fraud, mispricing, frozen redemptions, total loss"]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Verify, do not just collect"
+        },
+        {
+          "t": "list", "items": [
+            "Start from the manager's **due diligence questionnaire (DDQ)** and offering documents, then check the answers independently.",
+            "Confirm assets and NAV directly with the **administrator** and **custodian/prime broker**, not only through the manager.",
+            "Read the audited financial statements and check that the **auditor** is a recognised firm with the resources to audit this kind of fund.",
+            "Check who prices hard-to-value positions and whether an independent party reviews those marks.",
+            "Run background checks on key people and compare the track record with the strategy the manager says it follows."
+          ]
+        },
+        {
+          "t": "tip",
+          "text": "Many historical hedge fund frauds would have been caught by operational checks (independent confirmation of assets, a credible auditor, segregation of duties) rather than by analysing returns."
+        },
+        {
+          "t": "h",
+          "text": "Classic red flags"
+        },
+        {
+          "t": "list", "items": [
+            "The manager or an affiliate calculates the NAV with no independent administrator.",
+            "A tiny or unknown audit firm for a large, complex fund, or a recent unexplained change of auditor.",
+            "The same person can move cash and record trades (no segregation of duties).",
+            "Returns that are unusually smooth for the stated strategy, or style drift that the manager cannot explain.",
+            "Reluctance to grant access to service providers or to share documents."
+          ]
+        },
+        {
+          "t": "trap",
+          "text": "Strong, consistent past returns are not evidence of sound operations. Exceptionally smooth returns in a strategy that should be volatile are a reason to dig deeper, not to relax."
+        },
+        {
+          "t": "recap",
+          "text": "Investment due diligence tests the edge; operational due diligence tests the plumbing. Collect documents, then verify them with independent parties, and treat weak governance as a deal-breaker even when performance looks excellent."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-20261207-01",
+      "topic": "hf",
+      "tag": "Due diligence",
+      "level": 1,
+      "q": "Which of the following tasks belongs to operational rather than investment due diligence?",
+      "options": [
+        "Confirming fund assets and cash balances directly with the custodian and administrator",
+        "Assessing whether the manager's stock-selection edge is likely to persist",
+        "Attributing past returns to market beta and to security selection",
+        "Evaluating whether the strategy's capacity limits fund size"
+      ],
+      "answer": 0,
+      "explain": "Independent confirmation of assets checks that the money and the reported numbers are real, which is the job of **operational** due diligence. Judging the persistence of the manager's edge (the tempting choice) is investment due diligence: it asks whether returns are repeatable, not whether the assets exist."
+    },
+    {
+      "id": "q-20261207-02",
+      "topic": "hf",
+      "tag": "Due diligence",
+      "level": 3,
+      "q": "An allocator is reviewing a fund with an excellent eight-year record. The manager's answers in the due diligence questionnaire are thorough and well documented. What is the most appropriate next step?",
+      "options": [
+        "Verify the key answers independently with the administrator, custodian and auditor",
+        "Accept the questionnaire, since the long record already confirms the operations work",
+        "Ask the manager to sign a statement that every answer is true and then invest",
+        "Focus the remaining work on the investment process, since operations are covered"
+      ],
+      "answer": 0,
+      "explain": "A questionnaire is the manager's own account; good practice is to **verify** it with independent parties. A long record (the tempting choice) says nothing about whether assets exist or valuations are honest—several large frauds had smooth, long track records."
+    },
+    {
+      "id": "q-20261207-03",
+      "topic": "hf",
+      "tag": "Service providers",
+      "level": 1,
+      "q": "What is the main role of a hedge fund's external auditor?",
+      "options": [
+        "To give an independent opinion, usually once a year, on whether the fund's financial statements are fairly presented",
+        "To calculate the NAV every month and process subscriptions and redemptions",
+        "To provide margin financing and lend securities for short sales",
+        "To hold the fund's assets in segregated accounts"
+      ],
+      "answer": 0,
+      "explain": "The auditor issues an **annual opinion** on the financial statements. Monthly NAV calculation and investor processing (the tempting choice) is the administrator's job; financing and securities lending belong to the prime broker; safekeeping belongs to the custodian."
+    },
+    {
+      "id": "q-20261207-04",
+      "topic": "hf",
+      "tag": "Convertible arbitrage",
+      "level": 2,
+      "q": "A convertible arbitrage fund buys 100 convertible bonds, each convertible into 25 shares. The convertible's delta is 0.60. How many shares should the fund sell short to be delta neutral?",
+      "options": ["1,500", "2,500", "60", "1,000"],
+      "answer": 0,
+      "explain": "Shares controlled $= 100 \\times 25 = 2{,}500$. Hedge $= 0.60 \\times 2{,}500 =$ **1,500 shares** short. Shorting all 2,500 shares (the tempting choice) ignores delta and over-hedges: the bond moves only about 60% as much as the underlying shares.",
+      "calc": true
+    },
+    {
+      "id": "q-20261207-05",
+      "topic": "intro",
+      "tag": "Sharpe ratio",
+      "level": 2,
+      "q": "A fund returned 10.4% with a standard deviation of 12%. The risk-free rate was 3.2%. Its Sharpe ratio is closest to:",
+      "options": ["0.60", "0.87", "0.27", "1.67"],
+      "answer": 0,
+      "explain": "Sharpe $= (10.4\\% - 3.2\\%) / 12\\% = 7.2 / 12 =$ **0.60**. The tempting 0.87 divides the total return by volatility and forgets to subtract the risk-free rate.",
+      "calc": true
+    },
+    {
+      "id": "q-20261207-06",
+      "topic": "intro",
+      "tag": "Portfolio",
+      "level": 2,
+      "q": "A portfolio holds 60% in asset A (volatility 15%) and 40% in asset B (volatility 25%). The correlation between A and B is 0.2. The portfolio's volatility is closest to:",
+      "options": ["14.7%", "19.0%", "21.7%", "12.3%"],
+      "answer": 0,
+      "explain": "$\\sigma_p^2 = 0.6^2(0.15)^2 + 0.4^2(0.25)^2 + 2(0.6)(0.4)(0.2)(0.15)(0.25) = 0.0081 + 0.0100 + 0.0036 = 0.0217$, so $\\sigma_p = \\sqrt{0.0217} \\approx$ **14.7%**. The tempting 19.0% is the weighted average of volatilities, which is only correct when the correlation is exactly 1.",
+      "calc": true
+    },
+    {
+      "id": "q-20261207-07",
+      "topic": "intro",
+      "tag": "VaR",
+      "level": 2,
+      "q": "A USD 50 million portfolio has normally distributed daily returns with a mean of zero and a standard deviation of 1.2%. Using z = 1.645, its 95% 10-day VaR (square-root-of-time rule) is closest to:",
+      "options": ["USD 3.12 million", "USD 9.87 million", "USD 0.99 million", "USD 1.90 million"],
+      "answer": 0,
+      "explain": "1-day VaR $= 1.645 \\times 1.2\\% \\times 50 = $ USD 0.987 million. 10-day VaR $= 0.987 \\times \\sqrt{10} \\approx$ **USD 3.12 million**. The tempting USD 9.87 million multiplies by 10 instead of $\\sqrt{10}$: volatility grows with the square root of time when returns are independent.",
+      "calc": true
+    },
+    {
+      "id": "q-20261207-08",
+      "topic": "intro",
+      "tag": "Correlation",
+      "level": 3,
+      "q": "An analyst estimates the correlation between a private real estate fund (appraisal-based quarterly returns) and listed equities and finds it very low. What is the most likely bias in this estimate?",
+      "options": [
+        "It is understated, because smoothed appraisal returns lag market moves",
+        "It is overstated, because appraisers anchor on equity market prices",
+        "It is unbiased, because correlation is not affected by the volatility of either series",
+        "It is overstated, because quarterly data always exaggerate co-movement"
+      ],
+      "answer": 0,
+      "explain": "Appraisal-based returns are **smoothed and lagged**, so they fail to move in the same quarter as equities and the measured correlation is biased **downward** (as is volatility). Correlation is indeed scale-free, but smoothing changes the timing of returns, not only their scale—so the 'unbiased' choice is wrong."
+    },
+    {
+      "id": "q-20261207-09",
+      "topic": "real",
+      "tag": "Prepayment",
+      "level": 2,
+      "q": "A mortgage pool has a conditional prepayment rate (CPR) of 8% per year. The corresponding single monthly mortality (SMM) is closest to:",
+      "options": ["0.69%", "0.67%", "0.08%", "0.96%"],
+      "answer": 0,
+      "explain": "$\\text{SMM} = 1 - (1 - \\text{CPR})^{1/12} = 1 - 0.92^{1/12} \\approx$ **0.69%**. The tempting 0.67% simply divides 8% by 12, which ignores that each month's prepayments apply to a shrinking balance.",
+      "calc": true
+    },
+    {
+      "id": "q-20261207-10",
+      "topic": "real",
+      "tag": "Roll yield",
+      "level": 2,
+      "q": "Spot oil is USD 80 and the one-year futures contract trades at USD 76. If the spot price is still USD 80 when the contract expires, the return on the long futures position from convergence alone is closest to:",
+      "options": ["5.3%", "5.0%", "-5.0%", "0%"],
+      "answer": 0,
+      "explain": "In backwardation the futures price rises toward spot as expiry approaches: gain $= (80 - 76)/76 \\approx$ **5.3%**, a positive roll yield. The tempting 5.0% divides by the spot price, but the position was entered at the futures price of USD 76.",
+      "calc": true
+    },
+    {
+      "id": "q-20261207-11",
+      "topic": "real",
+      "tag": "Mortgages",
+      "level": 2,
+      "q": "A USD 400,000 fully amortizing 30-year mortgage carries a fixed rate of 6% with monthly payments of about USD 2,398. How much of the first payment reduces the principal?",
+      "options": ["About USD 398", "About USD 2,398", "About USD 2,000", "About USD 1,111"],
+      "answer": 0,
+      "explain": "First-month interest $= 400{,}000 \\times 0.06/12 = $ USD 2,000. Principal repaid $= 2{,}398 - 2{,}000 \\approx$ **USD 398**. The tempting USD 1,111 is $400{,}000 / 360$, which would only be right for a loan with no interest; early payments of a level-payment mortgage are mostly interest.",
+      "calc": true
+    },
+    {
+      "id": "q-20261207-12",
+      "topic": "real",
+      "tag": "Prepayment",
+      "level": 2,
+      "q": "Why do commercial mortgages (and the CMBS backed by them) usually carry less prepayment risk than residential mortgages?",
+      "options": [
+        "Commercial loans often include lockouts, defeasance or yield maintenance penalties",
+        "Commercial borrowers cannot refinance until the loan matures by law",
+        "Commercial mortgages are always floating rate, so falling rates never matter",
+        "Commercial loans amortize faster, so little principal is left to prepay"
+      ],
+      "answer": 0,
+      "explain": "Commercial loans are typically protected by **lockout periods, defeasance and yield maintenance**, which remove the borrower's gain from refinancing. There is no legal ban on refinancing (the tempting choice): the protection is contractual, and a borrower can still prepay if it pays the penalty or defeases."
+    },
+    {
+      "id": "q-20261207-13",
+      "topic": "pd",
+      "tag": "CDS",
+      "level": 2,
+      "q": "A reference entity has a constant annual default intensity (hazard rate) of 2.5% and an expected recovery rate of 40%. Using the credit triangle, the approximate annual premium on USD 20 million of CDS protection is:",
+      "options": ["USD 300,000", "USD 500,000", "USD 200,000", "USD 120,000"],
+      "answer": 0,
+      "explain": "Spread $\\approx \\lambda \\times (1 - R) = 2.5\\% \\times 60\\% = 1.5\\%$ (150 bp). Premium $= 1.5\\% \\times 20 = $ **USD 300,000** a year. The tempting USD 500,000 uses the default intensity alone and forgets that the protection buyer only loses the non-recovered 60%.",
+      "calc": true
+    },
+    {
+      "id": "q-20261207-14",
+      "topic": "pd",
+      "tag": "Mezzanine",
+      "level": 2,
+      "q": "A USD 30 million mezzanine loan pays 10% in cash plus 3% payment-in-kind (PIK) interest, compounded annually and added to principal. Ignoring repayments, the principal owed after three years is closest to:",
+      "options": ["USD 32.78 million", "USD 32.70 million", "USD 33.90 million", "USD 30.00 million"],
+      "answer": 0,
+      "explain": "Only the PIK part capitalises: $30 \\times 1.03^3 \\approx$ **USD 32.78 million**. The tempting USD 32.70 million adds simple interest ($3 \\times 0.9$) and misses compounding; USD 33.90 million wrongly capitalises the 10% cash coupon too.",
+      "calc": true
+    },
+    {
+      "id": "q-20261207-15",
+      "topic": "pe",
+      "tag": "Fees",
+      "level": 2,
+      "q": "A USD 500 million buyout fund charges 2% on committed capital during its five-year investment period and 1.5% on invested capital afterwards. In year 6, invested capital still held is USD 350 million. The year-6 management fee is:",
+      "options": ["USD 5.25 million", "USD 7.50 million", "USD 10.00 million", "USD 7.00 million"],
+      "answer": 0,
+      "explain": "After the investment period the fee base switches to invested capital: $1.5\\% \\times 350 = $ **USD 5.25 million**. The tempting USD 7.50 million applies the new rate to the old base (committed capital), ignoring the step-down in the fee base.",
+      "calc": true
+    },
+    {
+      "id": "q-20261207-16",
+      "topic": "pe",
+      "tag": "Secondaries",
+      "level": 3,
+      "q": "A buyer acquires an LP interest with a reported NAV of USD 40 million at 88% of NAV. The interest still has USD 10 million of unfunded commitments. What is the buyer's total potential cash outlay?",
+      "options": ["USD 45.2 million", "USD 35.2 million", "USD 50.0 million", "USD 30.8 million"],
+      "answer": 0,
+      "explain": "Price $= 0.88 \\times 40 = $ USD 35.2 million, and the buyer also inherits the obligation to meet future capital calls: $35.2 + 10 = $ **USD 45.2 million**. The tempting USD 35.2 million counts only the purchase price and forgets the unfunded commitment that passes to the buyer.",
+      "calc": true
+    },
+    {
+      "id": "q-20261207-17",
+      "topic": "ethics",
+      "tag": "MNPI",
+      "level": 3,
+      "q": "An analyst combines public filings, industry statistics and casual, non-material comments from a company's suppliers, and concludes that the company will miss its earnings forecast. Trading on this conclusion is generally:",
+      "options": [
+        "Permissible, because the conclusion is built from public and non-material information",
+        "Prohibited, because the conclusion itself is material and non-public",
+        "Permissible only after the conclusion has been shared with the company",
+        "Prohibited, because any conversation with suppliers creates insider status"
+      ],
+      "answer": 0,
+      "explain": "Assembling public information and **non-material** non-public pieces into an original conclusion is legitimate analysis, even if the conclusion turns out to be valuable. The tempting answer confuses a material *insight* with material non-public *information* received from an insider; what matters is the nature of the inputs."
+    },
+    {
+      "id": "q-20261207-18",
+      "topic": "ethics",
+      "tag": "Continuous improvement",
+      "level": 2,
+      "q": "A senior allocator still screens managers with a factor model she learned 15 years ago and declines training on newer methods, arguing that experience is enough. Which CAIA principle is she most at risk of neglecting?",
+      "options": ["Continued learning", "Partnership", "Client-first mindset", "Collaboration"],
+      "answer": 0,
+      "explain": "**Continued learning** (Principle 7) asks professionals to keep their knowledge and skills current as markets and tools evolve. Collaboration (the tempting choice) is about seeking peer review and diverse perspectives, not about updating one's own competence."
+    },
+    {
+      "id": "q-20261207-19",
+      "topic": "digital",
+      "tag": "Blockchain",
+      "level": 2,
+      "q": "In a block, the Merkle root is used mainly to:",
+      "options": [
+        "Summarise all the block's transactions in one hash, so any change to a transaction is detectable",
+        "Store the private keys of the users whose transactions are included",
+        "Set the mining difficulty for the next block",
+        "Encrypt transaction amounts so that they cannot be read"
+      ],
+      "answer": 0,
+      "explain": "Transaction hashes are combined pairwise up a tree into a single **Merkle root** stored in the block header; changing any transaction changes the root. Difficulty (the tempting choice) is set by a separate adjustment rule, and public blockchains hash data—they do not encrypt amounts."
+    },
+    {
+      "id": "q-20261207-20",
+      "topic": "digital",
+      "tag": "Networks",
+      "level": 2,
+      "q": "A blockchain protocol change makes previously invalid blocks valid, so nodes that do not upgrade reject the new blocks. This change is a:",
+      "options": ["Hard fork", "Soft fork", "Layer-2 upgrade", "51% attack"],
+      "answer": 0,
+      "explain": "Loosening the rules makes the change **not backward compatible**: old nodes reject new blocks and the chain can split, which defines a **hard fork**. A soft fork (the tempting choice) tightens the rules, so blocks from upgraded nodes remain valid for old nodes."
+    }
+  ],
+  "cards": [
+    {
+      "id": "c-20261207-01",
+      "topic": "hf",
+      "front": "Investment due diligence",
+      "back": "The half of manager selection that tests whether returns come from a real, repeatable edge: strategy, attribution, risk limits, style consistency, team and capacity.",
+      "hint": "Tests the edge, not the plumbing."
+    },
+    {
+      "id": "c-20261207-02",
+      "topic": "hf",
+      "front": "Due diligence questionnaire (DDQ)",
+      "back": "A standard set of written questions a manager answers about its firm, strategy, operations and service providers. The starting point of due diligence—its answers must still be verified independently."
+    },
+    {
+      "id": "c-20261207-03",
+      "topic": "hf",
+      "front": "Rehypothecation",
+      "back": "A prime broker reusing a client's pledged collateral for its own financing. It lowers borrowing costs but exposes the fund to loss or delay if the prime broker fails.",
+      "hint": "Your collateral, their balance sheet."
+    },
+    {
+      "id": "c-20261207-04",
+      "topic": "real",
+      "front": "Defeasance",
+      "back": "A way to release a commercial mortgage early without prepaying: the borrower replaces the property as collateral with a portfolio of government bonds whose cash flows match the remaining loan payments."
+    },
+    {
+      "id": "c-20261207-05",
+      "topic": "real",
+      "front": "Yield maintenance",
+      "back": "A prepayment penalty that compensates the lender for lost interest: roughly the present value of the gap between the loan rate and the reinvestment rate over the remaining term. It removes the borrower's gain from refinancing."
+    },
+    {
+      "id": "c-20261207-06",
+      "topic": "real",
+      "front": "Mortgage seasoning",
+      "back": "The age of a mortgage pool. Prepayment rates usually rise during the first months or years of a loan's life before levelling off, which is why the PSA benchmark ramps up over 30 months."
+    },
+    {
+      "id": "c-20261207-07",
+      "topic": "intro",
+      "front": "Square-root-of-time rule",
+      "back": "With independent returns, volatility and parametric VaR scale with the square root of the horizon: $\\sigma_T = \\sigma_1\\sqrt{T}$. Autocorrelated (e.g. smoothed) returns break the rule.",
+      "hint": "10 days is about 3.16 times one day, not 10."
+    },
+    {
+      "id": "c-20261207-08",
+      "topic": "pe",
+      "front": "Unfunded commitment",
+      "back": "The part of an LP's commitment not yet called by the GP. In a secondary sale it passes to the buyer, so the buyer's total exposure is the purchase price plus the unfunded amount."
+    },
+    {
+      "id": "c-20261207-09",
+      "topic": "digital",
+      "front": "Merkle root",
+      "back": "A single hash in the block header that summarises every transaction in the block, built by hashing transaction hashes pairwise up a tree. Changing any transaction changes the root."
+    },
+    {
+      "id": "c-20261207-10",
+      "topic": "digital",
+      "front": "Hard fork vs. soft fork",
+      "back": "A hard fork loosens the rules and is not backward compatible, so non-upgraded nodes reject new blocks and the chain may split. A soft fork tightens the rules and stays compatible with old nodes."
+    },
+    {
+      "id": "c-20261207-11",
+      "topic": "digital",
+      "front": "Genesis block",
+      "back": "The first block of a blockchain, hard-coded into the protocol. It is the only block with no predecessor hash."
+    }
+  ]
+}

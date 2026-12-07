@@ -42,7 +42,7 @@
         },
         { "t": "h", "text": "NPI versus ODCE" },
         {
-          "list": [
+          "items": [
             "The NPI tracks individual properties held by institutional investors and is reported **unlevered**, before fees.",
             "The NFI-ODCE tracks open-end diversified core **funds**: returns include the funds' moderate leverage and can be reported before or after fees.",
             "To compare a levered fund index with an unlevered property index, de-lever it: $R_U = \\frac{E}{V} R_L + \\frac{D}{V} r_d$."
