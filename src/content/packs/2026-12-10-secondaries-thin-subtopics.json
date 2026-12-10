@@ -1,0 +1,485 @@
+{
+  "id": "2026-12-10-secondaries-thin-subtopics",
+  "added": "2026-12-10",
+  "title": "Targeted review: secondaries, co-investments and thin subtopics",
+  "fiches": [
+    {
+      "id": "pe-secondaries-coinvestments",
+      "topic": "pe",
+      "title": "Secondaries and Co-investments",
+      "subtitle": "How LPs buy into existing funds and deals, how prices are set and where the conflicts sit.",
+      "minutes": 7,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Beyond committing to new funds, investors can reach private equity through **secondaries** (buying existing fund interests or assets) and **co-investments** (investing directly alongside a GP in a single deal). Both change the cost, timing and risk of a private equity programme."
+        },
+        {
+          "t": "h",
+          "text": "Two kinds of secondary deal"
+        },
+        {
+          "t": "table",
+          "head": [
+            "",
+            "LP-led",
+            "GP-led"
+          ],
+          "rows": [
+            [
+              "Who initiates",
+              "An LP selling its fund interest",
+              "The GP, restructuring its own fund"
+            ],
+            [
+              "Typical forms",
+              "Single interests, portfolios, strips, tail-ends",
+              "Continuation funds (single or multi-asset), tender offers"
+            ],
+            [
+              "Main motive",
+              "Liquidity, rebalancing, regulation, denominator effect",
+              "More time and capital for strong assets; liquidity for LPs"
+            ],
+            [
+              "Key issue",
+              "Price versus NAV",
+              "GP on both sides of the trade"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "How secondaries are priced"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Prices are quoted as a **percentage of NAV** at a past **reference date**; distributions and calls after that date are adjusted at closing.",
+            "The buyer takes on the **unfunded commitment**, so its total exposure is price plus future calls.",
+            "Discounts are deeper for older (tail-end) funds, weaker managers, high unfunded amounts and stressed markets.",
+            "**Deferred payment** of part of the price raises the headline price but lowers its present value."
+          ]
+        },
+        {
+          "t": "example",
+          "title": "Buying at a discount",
+          "lines": [
+            "Reported NAV USD 40 million, price 85% of NAV = USD 34 million.",
+            "Assets later realized at 92% of NAV = USD 36.8 million.",
+            "Multiple on price paid = 36.8 / 34 ≈ 1.08x: the discount absorbed the overstated NAV."
+          ]
+        },
+        {
+          "t": "tip",
+          "text": "Why investors like secondaries: capital is already invested, assets are visible (less **blind-pool** risk), the **J-curve** is shortened and cash comes back sooner, and diversification across vintages is quick to build."
+        },
+        {
+          "t": "trap",
+          "text": "In a **continuation fund**, the GP sells for the old fund and buys for the new one. The safeguards are a competitive price set by a lead buyer, an independent **fairness opinion** and a genuine choice for LPs to sell or roll. A price set from the GP's own last NAV is not a safeguard."
+        },
+        {
+          "t": "h",
+          "text": "Co-investments"
+        },
+        {
+          "t": "list",
+          "items": [
+            "**Benefits**: little or no management fee and carry, more control over exposure, a closer relationship with the GP.",
+            "**Costs and risks**: decisions in days or weeks, concentrated single-deal risk, need for in-house deal skills, and **adverse selection** (being offered the deals the GP least wants to keep).",
+            "**Co-underwriting** (before closing) gives better access but more work; **syndication** (after closing) is slower-paced but carries more selection risk."
+          ]
+        },
+        {
+          "t": "recap",
+          "text": "Secondaries buy into funds mid-life, often at a discount to NAV, softening the J-curve; LP-led deals turn on price, GP-led deals on the conflict of the GP being on both sides. Co-investments cut fees but add concentration, speed and adverse-selection risk."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-20261210-01",
+      "topic": "pe",
+      "tag": "Secondaries",
+      "level": 2,
+      "q": "A buyer acquires an LP interest with a reported NAV of USD 40 million at a price of 85% of NAV. The underlying assets are later realized for 92% of that reported NAV, with no further capital calls. What multiple does the buyer earn on the price paid?",
+      "options": [
+        "About 1.08x",
+        "About 0.92x",
+        "About 1.18x",
+        "About 1.00x"
+      ],
+      "answer": 0,
+      "explain": "Price paid = 0.85 × 40 = USD 34 million. Proceeds = 0.92 × 40 = USD 36.8 million. Multiple = 36.8 / 34 ≈ **1.08x**. The discount to NAV protects the buyer: even though NAV proved 8% too high, the buyer still makes money. 0.92x is the trap of measuring proceeds against reported NAV instead of the price actually paid; 1.18x assumes NAV was realized in full.",
+      "calc": true
+    },
+    {
+      "id": "q-20261210-02",
+      "topic": "pe",
+      "tag": "Co-investments",
+      "level": 3,
+      "q": "An LP can put USD 10 million into a deal either through the fund (2% annual management fee on the USD 10 million and 20% carry on profit after fees, no hurdle) or as a fee-free, carry-free co-investment. The deal grows to USD 18 million gross over 4 years. How much more net profit does the co-investment route deliver?",
+      "options": [
+        "USD 2.24 million",
+        "USD 0.80 million",
+        "USD 1.60 million",
+        "USD 1.44 million"
+      ],
+      "answer": 0,
+      "explain": "Fund route: fees = 0.02 × 10 × 4 = USD 0.8 million; carry = 20% × (8 − 0.8) = USD 1.44 million; net profit = 8 − 0.8 − 1.44 = USD 5.76 million. Co-investment keeps the full USD 8 million, so the saving is **USD 2.24 million**. Counting only the fees (0.8) or only the carry (1.44) understates the gap—fee savings are the main attraction of co-investing, set against adverse selection and concentration risk.",
+      "calc": true
+    },
+    {
+      "id": "q-20261210-03",
+      "topic": "pe",
+      "tag": "Secondaries",
+      "level": 3,
+      "q": "In a GP-led continuation fund, a sponsor moves a prized portfolio company from an old fund into a new vehicle it also manages. Which feature best addresses the central conflict of interest in this transaction?",
+      "options": [
+        "Existing LPs may choose to sell or roll over, with price set through a competitive process and an independent fairness opinion",
+        "The GP sets the transfer price at the last reported NAV, since that value was audited",
+        "The new vehicle charges no management fee for its first year",
+        "The GP commits that the company will be sold within 12 months"
+      ],
+      "answer": 0,
+      "explain": "The GP sits on **both sides**: it sells for the old fund and buys for the new one. The safeguards are an **independent price check** (a competitive auction led by a secondary buyer plus a fairness opinion) and a real **choice for LPs** to cash out or roll. Using the last NAV (the tempting answer) leaves the GP setting its own price; a stale, GP-driven mark is exactly the problem."
+    },
+    {
+      "id": "q-20261210-04",
+      "topic": "pe",
+      "tag": "J-curve",
+      "level": 2,
+      "q": "Why does buying a fund interest on the secondary market typically reduce the J-curve effect compared with a new primary commitment?",
+      "options": [
+        "The buyer enters after much of the capital is invested and the early fees and write-downs have already been absorbed",
+        "Secondary buyers are exempt from management fees for the remaining fund life",
+        "Secondary interests are marked to market daily, which smooths reported returns",
+        "The seller keeps all remaining unfunded commitments"
+      ],
+      "answer": 0,
+      "explain": "A secondary buyer steps in **mid-life**: the fund is largely invested, assets are visible, and the drag from early fees and conservative marks is behind it—often bought at a discount, so distributions come sooner. Fees still apply (the tempting fee-exemption answer is false), and unfunded commitments normally transfer **to the buyer**."
+    },
+    {
+      "id": "q-20261210-05",
+      "topic": "intro",
+      "tag": "Factor models",
+      "level": 2,
+      "q": "A two-factor model gives an expected return equal to the risk-free rate plus factor exposures times factor premiums. Risk-free rate 3%, market beta 1.2, market premium 5%, size beta 0.4, size premium 2%. What is the expected return?",
+      "options": [
+        "9.8%",
+        "9.0%",
+        "10.6%",
+        "8.2%"
+      ],
+      "answer": 0,
+      "explain": "Expected return = 3% + 1.2 × 5% + 0.4 × 2% = 3% + 6% + 0.8% = **9.8%**. 9.0% forgets the size factor (a single-factor CAPM answer); 10.6% adds the size premium without scaling it by its beta of 0.4.",
+      "calc": true
+    },
+    {
+      "id": "q-20261210-06",
+      "topic": "intro",
+      "tag": "Definition",
+      "level": 1,
+      "q": "A fund holds only large, listed US equities but uses short selling, leverage and a 20% performance fee with quarterly redemptions. Why is it usually classed as an alternative investment?",
+      "options": [
+        "Because of its structure and strategy, even though its underlying assets are traditional",
+        "Because listed equities are an alternative asset class",
+        "Because any fund charging a performance fee is a private equity fund",
+        "Because quarterly liquidity makes it a real asset"
+      ],
+      "answer": 0,
+      "explain": "Alternatives can be defined by **assets** (real estate, commodities) or by **structure and strategy** (hedge funds, private partnerships). Here the holdings are traditional, but leverage, shorting, incentive fees and restricted liquidity make it an alternative. Saying listed equities are themselves alternative is the trap—the label comes from how they are used and packaged."
+    },
+    {
+      "id": "q-20261210-07",
+      "topic": "intro",
+      "tag": "Performance ratios",
+      "level": 2,
+      "q": "A portfolio has a Sharpe ratio of 0.6. The market's volatility is 15%, the risk-free rate is 3% and the market return is 10%. What is the portfolio's M² (Modigliani–Modigliani) measure, and how does it compare with the market?",
+      "options": [
+        "12%, beating the market by 2 percentage points",
+        "9%, lagging the market by 1 percentage point",
+        "12.6%, beating the market by 2.6 percentage points",
+        "10%, matching the market"
+      ],
+      "answer": 0,
+      "explain": "M² rescales the portfolio to the market's volatility: M² = 3% + 0.6 × 15% = **12%**, versus the market's 10%, so it outperforms by 2 points on a risk-matched basis. 9% (0.6 × 15) forgets to add back the risk-free rate.",
+      "calc": true
+    },
+    {
+      "id": "q-20261210-08",
+      "topic": "intro",
+      "tag": "Liquidity terms",
+      "level": 2,
+      "q": "A fund with NAV of USD 500 million has a fund-level gate of 10% per quarter. Redemption requests total USD 80 million, including USD 20 million from one investor. If the gate is applied pro rata, how much does that investor receive this quarter?",
+      "options": [
+        "USD 12.5 million",
+        "USD 2.0 million",
+        "USD 20.0 million",
+        "USD 5.0 million"
+      ],
+      "answer": 0,
+      "explain": "Gate capacity = 10% × 500 = USD 50 million, so each request is paid 50/80 = 62.5%. The investor receives 0.625 × 20 = **USD 12.5 million**, and the rest rolls to later dates. USD 2 million applies the 10% to the investor's own request, which would be an investor-level gate, not a fund-level one.",
+      "calc": true
+    },
+    {
+      "id": "q-20261210-09",
+      "topic": "real",
+      "tag": "Leverage",
+      "level": 3,
+      "q": "A property is bought with 60% debt at a 5% interest rate. Over the year the property's unlevered total return is −4%. Ignoring taxes and fees, what is the return on the equity?",
+      "options": [
+        "−17.5%",
+        "−10.0%",
+        "−6.4%",
+        "−4.0%"
+      ],
+      "answer": 0,
+      "explain": "Levered return = (property return − debt share × interest rate) / equity share = (−4% − 0.6 × 5%) / 0.4 = −7% / 0.4 = **−17.5%**. The equity bears the whole property loss plus the interest on debt; −10% (−4% / 0.4) forgets the interest cost. Leverage magnifies losses as well as gains—here negative leverage, since the property return is below the cost of debt.",
+      "calc": true
+    },
+    {
+      "id": "q-20261210-10",
+      "topic": "real",
+      "tag": "Index returns",
+      "level": 2,
+      "q": "Using a simplified NCREIF-style split with no intra-period cash flows: a property starts the quarter worth USD 100 million, earns NOI of USD 5 million, spends USD 1 million on capital improvements and ends the quarter appraised at USD 103 million. What are the income and appreciation returns?",
+      "options": [
+        "Income 5%, appreciation 2%",
+        "Income 5%, appreciation 3%",
+        "Income 4%, appreciation 3%",
+        "Income 6%, appreciation 2%"
+      ],
+      "answer": 0,
+      "explain": "Income return = NOI / starting value = 5 / 100 = **5%**. Appreciation return = (ending value − starting value − capital expenditure) / starting value = (103 − 100 − 1) / 100 = **2%**. Capex is subtracted because the value it bought is not market appreciation; ignoring it gives the tempting 3%.",
+      "calc": true
+    },
+    {
+      "id": "q-20261210-11",
+      "topic": "real",
+      "tag": "Intellectual property",
+      "level": 2,
+      "q": "Which statement best describes the cash flows of a portfolio of film or music royalties held as an investment?",
+      "options": [
+        "Income tends to be front-loaded and decays over time, with low correlation to the economic cycle",
+        "Income is fixed by contract and rises with inflation, like a core lease",
+        "Income only arrives at a single exit when the rights are sold",
+        "Income moves almost one for one with the equity market"
+      ],
+      "answer": 0,
+      "explain": "Royalty income usually peaks soon after release and then **decays**, with occasional revivals; demand depends on consumer tastes more than on GDP, so correlation with markets is low. Contractual inflation-linked income (the tempting answer) describes leases or regulated infrastructure, not creative works."
+    },
+    {
+      "id": "q-20261210-12",
+      "topic": "hf",
+      "tag": "Fixed income arbitrage",
+      "level": 3,
+      "q": "A fund is long off-the-run Treasuries and short the more liquid on-the-run issue, expecting the yield spread to narrow. Which event poses the greatest risk to this trade?",
+      "options": [
+        "A flight to liquidity that pushes on-the-run prices up and widens the spread just as financing tightens",
+        "A gradual parallel fall in all Treasury yields",
+        "A steady decline in market volatility",
+        "A rise in corporate bond issuance"
+      ],
+      "answer": 0,
+      "explain": "The trade is roughly duration-neutral, so a parallel yield move (the tempting answer) barely matters. The danger is a **flight to liquidity**: investors pay up for the liquid on-the-run bond, the spread widens, and lenders raise haircuts—forcing leveraged funds to unwind at a loss. This is the classic convergence-trade blow-up."
+    },
+    {
+      "id": "q-20261210-13",
+      "topic": "hf",
+      "tag": "Multistrategy",
+      "level": 2,
+      "q": "A fund of funds holds two managers, each charging a 20% incentive fee with no netting between them. Manager A earns USD 20 million of profit and manager B loses USD 10 million. A multistrategy fund with the same results charges 20% on its net profit. How much incentive fee is paid in each case?",
+      "options": [
+        "USD 4 million in the fund of funds, USD 2 million in the multistrategy fund",
+        "USD 2 million in both",
+        "USD 4 million in both",
+        "USD 6 million in the fund of funds, USD 2 million in the multistrategy fund"
+      ],
+      "answer": 0,
+      "explain": "In the fund of funds, A charges 20% × 20 = USD 4 million and B charges nothing—B's loss does not offset A's fee (**netting risk**). The multistrategy fund nets the books first: 20% × (20 − 10) = **USD 2 million**. Netting at the fund level is a key cost advantage of multistrategy funds.",
+      "calc": true
+    },
+    {
+      "id": "q-20261210-14",
+      "topic": "hf",
+      "tag": "Activism",
+      "level": 2,
+      "q": "Which feature most distinguishes activist hedge funds from other event-driven strategies?",
+      "options": [
+        "They take a stake and push management to change, so they help create the event they profit from",
+        "They only trade after a merger has been publicly announced",
+        "They hold diversified, beta-neutral books of hundreds of stocks",
+        "They invest only in companies that have already filed for bankruptcy"
+      ],
+      "answer": 0,
+      "explain": "Activists are **proactive**: they buy a meaningful stake and campaign (board seats, proxy contests, asset sales, capital return) to unlock value. Merger arbitrage, by contrast, reacts to an already announced deal—the tempting confusion. Activist books are usually concentrated, not hundreds of names."
+    },
+    {
+      "id": "q-20261210-15",
+      "topic": "pd",
+      "tag": "Market growth",
+      "level": 1,
+      "q": "Which development is most often cited as a main driver of private credit's growth since the 2008 crisis?",
+      "options": [
+        "Tighter bank capital and regulatory rules that reduced banks' lending to mid-sized, leveraged borrowers",
+        "A ban on high-yield bond issuance in the United States",
+        "The disappearance of private equity sponsors as borrowers",
+        "Central banks lending directly to mid-market companies"
+      ],
+      "answer": 0,
+      "explain": "After 2008, stricter capital and leverage rules made riskier corporate loans costlier for banks to hold, so non-bank lenders filled the gap—especially for sponsor-backed mid-market companies. Far from disappearing, private equity sponsors are the main borrowers in direct lending; high-yield issuance was never banned."
+    },
+    {
+      "id": "q-20261210-16",
+      "topic": "pd",
+      "tag": "Loans vs bonds",
+      "level": 2,
+      "q": "Compared with a typical high-yield bond, a typical leveraged loan is most likely to be:",
+      "options": [
+        "Senior secured, floating rate and prepayable at or near par",
+        "Unsecured, fixed rate and non-callable for several years",
+        "Subordinated with an equity kicker",
+        "Listed on an exchange and settled in two days"
+      ],
+      "answer": 0,
+      "explain": "Leveraged loans are usually **senior secured**, pay a **floating** coupon (base rate plus spread) and can be repaid early with little or no penalty. High-yield bonds are typically unsecured, **fixed** rate and carry call protection—the tempting mirror-image answer. Equity kickers belong to mezzanine; loans settle slowly, often well beyond two days."
+    },
+    {
+      "id": "q-20261210-17",
+      "topic": "pd",
+      "tag": "Structured credit",
+      "level": 3,
+      "q": "A USD 500 million loan pool backs tranches with an equity tranche of 0–8% and a mezzanine tranche of 8–15%. If the pool loses 12% of its principal, what share of the mezzanine tranche's principal is lost?",
+      "options": [
+        "About 57%",
+        "About 12%",
+        "About 33%",
+        "100%"
+      ],
+      "answer": 0,
+      "explain": "Pool loss = 12% × 500 = USD 60 million. Equity (8% = USD 40 million) absorbs the first 40 and is wiped out. The remaining USD 20 million hits mezzanine, which is 7% × 500 = USD 35 million thick: 20 / 35 ≈ **57%**. 12% applies the pool loss rate to the tranche, ignoring the leverage that tranching creates.",
+      "calc": true
+    },
+    {
+      "id": "q-20261210-18",
+      "topic": "ethics",
+      "tag": "Principal–agent",
+      "level": 2,
+      "q": "A real estate manager is paid a fee on gross assets under management. It proposes adding more leverage to a core fund, which would raise its fee but push risk beyond what the investors signed up for. Under the CAIA principles, what should the manager do?",
+      "options": [
+        "Disclose the conflict and recommend only what fits the investors' mandate and interests, putting clients first",
+        "Add the leverage, since the fund documents allow some borrowing",
+        "Add the leverage but waive one quarter's fee to compensate investors",
+        "Decide privately, because leverage policy is a portfolio decision"
+      ],
+      "answer": 0,
+      "explain": "A fee on gross assets rewards the agent for adding debt—a textbook **principal–agent** conflict. The client-first principle requires the manager to put investors' interests and mandate ahead of its own fee, and to disclose the conflict. Technical permission in the documents (the tempting answer) does not make an action that serves the agent at the client's expense acceptable."
+    },
+    {
+      "id": "q-20261210-19",
+      "topic": "ethics",
+      "tag": "Risk management",
+      "level": 2,
+      "q": "An analyst notices that a fund's valuation model has not been independently reviewed for three years, although market conditions have changed sharply. Which response best reflects sound professional practice?",
+      "options": [
+        "Raise the issue so the model is reviewed and challenged, even if no error has yet appeared",
+        "Wait until the auditor raises the issue, as reviewing models is their job",
+        "Keep using the model, since a three-year track record shows it works",
+        "Quietly adjust the outputs by judgment until a review is scheduled"
+      ],
+      "answer": 0,
+      "explain": "High standards of practice include identifying and escalating risks before they cause harm—a stale model in changed markets is such a risk. Leaving it to the auditor (the tempting answer) shifts responsibility away; undocumented manual adjustments harm transparency."
+    },
+    {
+      "id": "q-20261210-20",
+      "topic": "digital",
+      "tag": "Stablecoins",
+      "level": 3,
+      "q": "A crypto-collateralized stablecoin vault holds USD 1,500 of ether against USD 1,000 of minted stablecoins. Liquidation is triggered if the collateral ratio falls to 120%. By how much can the ether price fall before liquidation?",
+      "options": [
+        "20%",
+        "33%",
+        "50%",
+        "30%"
+      ],
+      "answer": 0,
+      "explain": "Liquidation occurs when collateral value = 1.20 × 1,000 = USD 1,200. From USD 1,500 that is a fall of 300 / 1,500 = **20%**. 33% would be the fall to exactly 100% coverage (1,500 → 1,000), which ignores the safety buffer that over-collateralized designs keep.",
+      "calc": true
+    }
+  ],
+  "cards": [
+    {
+      "id": "c-20261210-01",
+      "topic": "pe",
+      "front": "LP-led secondary",
+      "back": "A sale in which an existing limited partner sells its fund interest (and unfunded commitment) to a buyer, usually to rebalance or raise liquidity.",
+      "hint": "The seller is the LP; the GP only approves the transfer."
+    },
+    {
+      "id": "c-20261210-02",
+      "topic": "pe",
+      "front": "Tail-end secondary",
+      "back": "Purchase of an interest in an old fund near the end of its life, holding a few remaining assets; often priced at a deep discount."
+    },
+    {
+      "id": "c-20261210-03",
+      "topic": "pe",
+      "front": "Strip sale",
+      "back": "A secondary in which an investor sells a slice (strip) of several fund interests at once rather than whole positions."
+    },
+    {
+      "id": "c-20261210-04",
+      "topic": "pe",
+      "front": "Reference date (secondary pricing)",
+      "back": "The past NAV date on which a secondary price is quoted as a percentage; cash flows after that date are adjusted at closing.",
+      "hint": "Price = % of NAV at the reference date."
+    },
+    {
+      "id": "c-20261210-05",
+      "topic": "pe",
+      "front": "Deferred consideration",
+      "back": "Part of a secondary purchase price paid months after closing; it raises the effective price for the seller and lowers the buyer's upfront cash."
+    },
+    {
+      "id": "c-20261210-06",
+      "topic": "pe",
+      "front": "Continuation fund fairness opinion",
+      "back": "An independent valuation of the assets moved into a GP-led continuation vehicle, used to check that the transfer price is fair to selling LPs.",
+      "hint": "The GP is on both sides, so someone else checks the price."
+    },
+    {
+      "id": "c-20261210-07",
+      "topic": "pe",
+      "front": "NAV facility (NAV loan)",
+      "back": "A loan to a private fund secured by the value of its portfolio, used late in fund life for liquidity or follow-on capital.",
+      "hint": "Unlike a subscription line, it is backed by assets, not by LP commitments."
+    },
+    {
+      "id": "c-20261210-08",
+      "topic": "pe",
+      "front": "Adverse selection in co-investments",
+      "back": "The risk that the deals offered for co-investment are the ones the GP is least keen to keep in the fund."
+    },
+    {
+      "id": "c-20261210-09",
+      "topic": "pe",
+      "front": "Co-underwriting vs. syndication",
+      "back": "Co-underwriting means investing alongside the GP before the deal closes; syndication means buying part of the stake from the GP after closing."
+    },
+    {
+      "id": "c-20261210-10",
+      "topic": "intro",
+      "front": "Fama–French three-factor model",
+      "back": "An equity factor model explaining returns with market, size (small minus big) and value (high minus low book-to-market) factors.",
+      "hint": "SMB and HML on top of the market."
+    },
+    {
+      "id": "c-20261210-11",
+      "topic": "hf",
+      "front": "Flight to liquidity",
+      "back": "A market stress episode in which investors rush into the most liquid assets, widening liquidity spreads and hurting convergence trades."
+    }
+  ]
+}
