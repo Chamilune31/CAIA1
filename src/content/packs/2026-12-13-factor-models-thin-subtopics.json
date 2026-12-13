@@ -1,0 +1,272 @@
+{
+  "id": "2026-12-13-factor-models-thin-subtopics",
+  "added": "2026-12-13",
+  "title": "Targeted review: factor models, diversification and thin subtopics",
+  "fiches": [
+    {
+      "id": "intro-factor-models-diversification",
+      "topic": "intro",
+      "title": "Factor Models and Diversification",
+      "subtitle": "Splitting risk and return into systematic and specific parts, and what diversification can and cannot remove.",
+      "minutes": 8,
+      "blocks": [
+        {"t": "p", "text": "A **factor model** explains an asset's returns with a small number of common drivers (factors) such as the equity market, size, value, credit or momentum. Each asset's sensitivity to a factor is its **factor loading** (or beta). Whatever the factors do not explain is the **idiosyncratic** (specific) part."},
+        {"t": "formula", "tex": "R_i - R_f = \\alpha_i + \\beta_{i,1} F_1 + \\beta_{i,2} F_2 + \\dots + \\varepsilon_i", "label": "Ex post factor regression", "note": "$F_k$ are factor excess returns; $\\alpha_i$ is the return not explained by the factors; $\\varepsilon_i$ is the idiosyncratic residual."},
+        {"t": "formula", "tex": "E(R_i) = R_f + \\sum_k \\beta_{i,k}\\,\\lambda_k", "label": "Ex ante (expected) return", "note": "$\\lambda_k$ is the risk premium earned per unit of exposure to factor $k$."},
+        {"t": "h", "text": "Systematic and idiosyncratic risk"},
+        {"t": "p", "text": "In a single-factor model the residual is uncorrelated with the factor, so total variance splits cleanly into two parts:"},
+        {"t": "formula", "tex": "\\sigma_i^2 = \\beta_i^2\\,\\sigma_m^2 + \\sigma_{\\varepsilon}^2", "label": "Variance decomposition", "note": "The share $\\beta_i^2\\sigma_m^2/\\sigma_i^2$ is the regression's $R^2$."},
+        {"t": "example", "title": "Worked example", "lines": ["Beta 1.2, market volatility 15%, total volatility 25%.", "Systematic variance $= (1.2 \\times 0.15)^2 = 0.0324$; total variance $= 0.0625$.", "$R^2 = 0.0324 / 0.0625 \\approx 52\\%$.", "Idiosyncratic volatility $= \\sqrt{0.0625 - 0.0324} \\approx 17.3\\%$."]},
+        {"t": "trap", "text": "Volatilities do not add: idiosyncratic volatility is **not** 25% − 18% = 7%. Always subtract **variances**, then take the square root."},
+        {"t": "h", "text": "How far diversification goes"},
+        {"t": "p", "text": "For an equally weighted portfolio of $N$ assets with average variance $\\bar{\\sigma}^2$ and average pairwise covariance $\\overline{\\text{cov}}$:"},
+        {"t": "formula", "tex": "\\sigma_p^2 = \\frac{1}{N}\\,\\bar{\\sigma}^2 + \\frac{N-1}{N}\\,\\overline{\\text{cov}}", "label": "Equally weighted portfolio variance"},
+        {"t": "list", "items": ["As $N$ grows, the first term (specific risk) vanishes.", "Portfolio variance converges to the **average covariance**: this systematic floor cannot be diversified away.", "Adding a new asset therefore helps most when its correlation with the existing holdings is low, not merely when its own volatility is low."]},
+        {"t": "tip", "text": "Only **systematic** risk should earn a risk premium in equilibrium, because specific risk can be removed cheaply by diversifying. Returns that come from factor exposure are beta (traditional or alternative); only what remains after all relevant factors is alpha."},
+        {"t": "h", "text": "Factor models applied to alternatives"},
+        {"t": "table", "head": ["Issue", "What goes wrong", "Remedy"], "rows": [["Omitted factor", "A missing factor (size, value, credit, illiquidity) shows up as false alpha", "Add the relevant alternative-beta factors"], ["Nonlinear payoffs", "Option-like strategies have different betas in up and down markets", "Up/down betas or option-based factors"], ["Smoothed returns", "Appraisal-based or stale prices understate beta and volatility", "Unsmooth returns or add lagged factor terms"], ["Time-varying exposures", "Tactical managers change betas, so one fixed beta blurs skill and exposure", "Rolling-window or conditional regressions"]]},
+        {"t": "recap", "text": "A factor model separates what a fund earns from common, replicable exposures (beta) from what is specific to it (alpha plus noise). Diversification removes specific risk but never the average covariance, so the factors are where the irreducible risk lives."}
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-20261213-01",
+      "topic": "intro",
+      "tag": "Factor models",
+      "level": 2,
+      "q": "In a single-factor model, a fund has a market beta of 1.2. Market volatility is 15% and the fund's total volatility is 25%. The fund's idiosyncratic volatility is closest to:",
+      "options": ["17.3%", "7.0%", "13.0%", "25.0%"],
+      "answer": 0,
+      "explain": "Systematic variance = $(1.2 \\times 0.15)^2 = 0.0324$. Total variance = $0.25^2 = 0.0625$. Idiosyncratic variance = 0.0625 − 0.0324 = 0.0301, so idiosyncratic volatility = $\\sqrt{0.0301} \\approx$ **17.3%**. The trap 7.0% subtracts volatilities (25% − 18%) instead of variances; risks only add as variances when the parts are uncorrelated.",
+      "calc": true
+    },
+    {
+      "id": "q-20261213-02",
+      "topic": "intro",
+      "tag": "Factor models",
+      "level": 2,
+      "q": "Over the past year a fund returned 11%. The risk-free rate was 2%, the market's excess return was 6% and the value factor (value minus growth) returned 3%. The fund's market beta is 0.9 and its value loading is 0.5. Its ex post alpha from this two-factor model is:",
+      "options": ["2.1%", "3.6%", "5.0%", "9.0%"],
+      "answer": 0,
+      "explain": "Alpha = 11% − 2% − (0.9 × 6%) − (0.5 × 3%) = 11 − 2 − 5.4 − 1.5 = **2.1%**. The trap 3.6% ignores the value exposure: part of what looks like skill is simply a reward for tilting toward cheap stocks, which is alternative beta, not alpha.",
+      "calc": true
+    },
+    {
+      "id": "q-20261213-03",
+      "topic": "intro",
+      "tag": "Portfolio",
+      "level": 3,
+      "q": "An equally weighted portfolio holds 20 assets, each with a volatility of 30% and a pairwise correlation of 0.3 with every other asset. The portfolio volatility is closest to:",
+      "options": ["17.4%", "6.7%", "16.4%", "30.0%"],
+      "answer": 0,
+      "explain": "Variance = 0.09 and covariance = 0.3 × 0.09 = 0.027. Portfolio variance = $\\frac{1}{20}(0.09) + \\frac{19}{20}(0.027) = 0.0045 + 0.02565 = 0.03015$, so volatility ≈ **17.4%**. The trap 6.7% (30%/√20) assumes zero correlation; 16.4% (√0.027) is the floor reached only with infinitely many assets.",
+      "calc": true
+    },
+    {
+      "id": "q-20261213-04",
+      "topic": "intro",
+      "tag": "Portfolio",
+      "level": 2,
+      "q": "As more and more assets are added to an equally weighted portfolio, its variance converges to:",
+      "options": ["The average covariance between the assets", "Zero", "The average variance of the assets", "The variance of the least risky asset"],
+      "answer": 0,
+      "explain": "The specific-risk term $\\bar{\\sigma}^2/N$ shrinks to zero, but the covariance term tends to the **average covariance**, which is the systematic risk that diversification cannot remove. Zero would only be reached if the assets were uncorrelated on average.",
+      "calc": false
+    },
+    {
+      "id": "q-20261213-05",
+      "topic": "intro",
+      "tag": "Factor models",
+      "level": 3,
+      "q": "Most of a fund's historical return can be replicated with a cheap, liquid combination of equity, credit and momentum factor exposures. The most appropriate conclusion is that the fund mainly delivers:",
+      "options": ["Alternative beta, which should not command alpha-level fees", "Alpha, because its exposures are not to the equity market alone", "Idiosyncratic return, because factors other than the market are involved", "Pure timing skill, because factor premiums vary over time"],
+      "answer": 0,
+      "explain": "Returns that can be reproduced by systematic, transparent factor exposures are **alternative beta**: real return sources, but not manager-specific skill, so they deserve lower fees. The tempting error is to call anything not explained by the equity market alpha; alpha is what remains after *all* relevant factors.",
+      "calc": false
+    },
+    {
+      "id": "q-20261213-06",
+      "topic": "real",
+      "tag": "Real estate styles",
+      "level": 2,
+      "q": "Which profile best describes an opportunistic real estate strategy?",
+      "options": ["High leverage, development or repositioning, and most of the return expected from appreciation", "Low leverage, fully leased properties and most of the return from income", "Moderate leverage, minor leasing improvements and a balanced mix of income and appreciation", "No leverage and long-term net leases to investment-grade tenants"],
+      "answer": 0,
+      "explain": "**Opportunistic** real estate takes development, redevelopment or distressed situations, typically with high leverage, so returns depend mainly on **appreciation** and are more volatile. Low leverage and income-driven returns describe **core**; the middle option is **value-added**.",
+      "calc": false
+    },
+    {
+      "id": "q-20261213-07",
+      "topic": "real",
+      "tag": "Land",
+      "level": 3,
+      "q": "Viewing undeveloped land as a real option on future construction implies that, all else equal, greater uncertainty about future property values will:",
+      "options": ["Increase the value of the land and tend to delay development", "Decrease the value of the land and speed up development", "Leave the land value unchanged because the expected building value is unchanged", "Decrease the value of the land because investors dislike risk"],
+      "answer": 0,
+      "explain": "Undeveloped land is like a **call option** on building: higher volatility raises option value, and the owner gains by waiting to see how values evolve, so development tends to be **delayed**. The trap is to treat land like a simple discounted cash flow, where more risk always lowers value.",
+      "calc": false
+    },
+    {
+      "id": "q-20261213-08",
+      "topic": "real",
+      "tag": "Securitization",
+      "level": 2,
+      "q": "A USD 500 million CMBS pool is split into a senior tranche (70%), a mezzanine tranche (20%) and an equity tranche (10%). Cumulative losses reach 12% of the pool. What percentage of its principal does the mezzanine tranche lose?",
+      "options": ["10%", "12%", "20%", "0%"],
+      "answer": 0,
+      "explain": "Losses = 12% × 500 = USD 60 million. The equity tranche (USD 50 million) absorbs the first 50, leaving USD 10 million for the mezzanine tranche (USD 100 million), a loss of **10%** of its principal. The trap 12% applies the pool loss rate to every tranche, ignoring subordination.",
+      "calc": true
+    },
+    {
+      "id": "q-20261213-09",
+      "topic": "real",
+      "tag": "Real estate",
+      "level": 2,
+      "q": "Unlevered private real estate shows a much lower volatility and correlation with equities than REITs owning similar properties. The main reason is that private real estate returns:",
+      "options": ["Are based on appraisals, which smooth and lag true value changes", "Come from properties of systematically lower quality", "Are reported net of fees while REIT returns are gross", "Exclude the income component of return"],
+      "answer": 0,
+      "explain": "Appraisal-based indices **smooth** and **lag** price changes, understating volatility and correlation; REIT prices reflect market moves immediately (and include REIT leverage). Over long horizons both track the same underlying assets, so the difference is largely a measurement effect, not a quality difference.",
+      "calc": false
+    },
+    {
+      "id": "q-20261213-10",
+      "topic": "hf",
+      "tag": "Classification",
+      "level": 2,
+      "q": "A fund marketed as merger arbitrage gradually shifts into long-biased distressed equity positions to chase higher returns. For an allocator this is mainly a problem because:",
+      "options": ["The fund's risk no longer matches the role it was hired for in the portfolio (style drift)", "Merger arbitrage funds are not allowed to hold equities", "Distressed investing always produces lower returns than merger arbitrage", "It automatically triggers a survivorship bias in the index"],
+      "answer": 0,
+      "explain": "**Style drift** means the fund no longer delivers the exposure it was classified and hired for, so the allocator's portfolio ends up with unintended risks and a misleading strategy classification. It is not a legal prohibition, and the performance consequence can go either way.",
+      "calc": false
+    },
+    {
+      "id": "q-20261213-11",
+      "topic": "hf",
+      "tag": "Structure",
+      "level": 2,
+      "q": "In a master–feeder structure, US tax-exempt investors such as endowments usually invest through the offshore feeder corporation mainly to:",
+      "options": ["Avoid unrelated business taxable income (UBTI) generated by the fund's use of leverage", "Escape all regulatory oversight of the manager", "Obtain a lower management fee than onshore investors", "Gain daily liquidity unavailable in the onshore feeder"],
+      "answer": 0,
+      "explain": "The offshore corporation acts as a **blocker**: leverage-financed income that would be UBTI if earned directly through a partnership is converted into corporate dividends, which are not taxable for tax-exempt investors. Taxable US investors normally use the onshore limited partnership; fees and liquidity terms are usually the same in both feeders.",
+      "calc": false
+    },
+    {
+      "id": "q-20261213-12",
+      "topic": "hf",
+      "tag": "Data biases",
+      "level": 2,
+      "q": "Over a period, 80 funds survived with an average return of 10%, while 20 funds that stopped reporting averaged −2%. A database that keeps only surviving funds overstates the average return of all funds by:",
+      "options": ["2.4 percentage points", "12.0 percentage points", "2.0 percentage points", "8.0 percentage points"],
+      "answer": 0,
+      "explain": "Average of all funds = 0.8 × 10% + 0.2 × (−2%) = 8.0% − 0.4% = 7.6%. Survivors show 10%, so survivorship bias = 10% − 7.6% = **2.4 points**. The trap 12.0 is the gap between survivors and dead funds, not between survivors and the whole population.",
+      "calc": true
+    },
+    {
+      "id": "q-20261213-13",
+      "topic": "pd",
+      "tag": "Merton model",
+      "level": 3,
+      "q": "In the Merton model, a firm has assets worth USD 120 million and a single zero-coupon debt issue with face value USD 100 million due in 2 years. Its equity, valued as a call option, is worth USD 32 million. The continuously compounded risk-free rate is 4%. The value of the put option embedded in the debt (the credit-risk discount) is closest to:",
+      "options": ["USD 4.3 million", "USD 12.0 million", "USD 20.0 million", "USD 7.7 million"],
+      "answer": 0,
+      "explain": "Risky debt = assets − equity = 120 − 32 = USD 88 million. Riskless value of the face = $100e^{-0.04 \\times 2} \\approx$ USD 92.3 million. Risky debt = riskless debt − put, so put ≈ 92.3 − 88 = **USD 4.3 million**. The trap 12.0 compares risky debt with the undiscounted face value, mixing time value with credit risk.",
+      "calc": true
+    },
+    {
+      "id": "q-20261213-14",
+      "topic": "pd",
+      "tag": "Credit models",
+      "level": 3,
+      "q": "A bond trades at a credit spread of 180 basis points and its expected recovery rate is 40%. Using the credit triangle and a constant hazard rate, the probability that the issuer defaults within 2 years is closest to:",
+      "options": ["5.8%", "3.6%", "8.6%", "6.0%"],
+      "answer": 0,
+      "explain": "Hazard rate λ = spread / (1 − R) = 1.8% / 0.6 = 3%. Two-year default probability = $1 - e^{-0.03 \\times 2} = 1 - e^{-0.06} \\approx$ **5.8%**. The trap 8.6% divides the spread by the recovery rate (λ = 4.5%) instead of the loss rate; 6.0% simply doubles λ, ignoring compounding of survival.",
+      "calc": true
+    },
+    {
+      "id": "q-20261213-15",
+      "topic": "pd",
+      "tag": "Recovery",
+      "level": 3,
+      "q": "Empirically, recovery rates tend to fall when default rates rise. Compared with a model that treats them as independent, this relationship means that:",
+      "options": ["Credit losses in recessions are larger than the product of average default and loss rates suggests", "Expected losses are overstated in recessions", "Senior secured loans become riskier than unsecured bonds in downturns", "Recovery rates can be ignored when pricing credit"],
+      "answer": 0,
+      "explain": "In downturns more borrowers default **and** each default recovers less (collateral values and buyer demand fall), so losses cluster in bad times and exceed what average PD × average LGD implies. The trap is to think the effects offset; they reinforce each other. Seniority ranking is unchanged.",
+      "calc": false
+    },
+    {
+      "id": "q-20261213-16",
+      "topic": "pd",
+      "tag": "Market growth",
+      "level": 1,
+      "q": "A key driver of the growth of private credit (especially direct lending to middle-market companies) since the 2008 financial crisis has been:",
+      "options": ["Banks reducing riskier corporate lending under stricter capital and regulatory rules", "A ban on high-yield bond issuance in the United States", "Lower demand for loans from private equity sponsors", "Central banks lending directly to middle-market firms"],
+      "answer": 0,
+      "explain": "Post-crisis rules (higher capital requirements, leverage limits, closer supervision) made it costlier for **banks** to hold leveraged middle-market loans, and non-bank lenders filled the gap. Sponsor demand for financing grew rather than fell, and high-yield issuance was never banned.",
+      "calc": false
+    },
+    {
+      "id": "q-20261213-17",
+      "topic": "pe",
+      "tag": "Waterfall",
+      "level": 3,
+      "q": "A fund called USD 100 million and distributed USD 123 million in total. Under a European waterfall, LPs are owed a preferred return of USD 20 million, followed by a 100% GP catch-up until the GP has 20% of profits, then an 80/20 split. The GP's carried interest is:",
+      "options": ["USD 3.0 million", "USD 4.6 million", "USD 0.6 million", "USD 0"],
+      "answer": 0,
+      "explain": "After returning USD 100 million of capital and the USD 20 million preferred return, USD 3 million is left. A full catch-up would need USD 5 million (20/80 × 20), so all **USD 3 million** goes to the GP and the catch-up is incomplete: the GP ends with only 13% of the USD 23 million profit. The trap 4.6 assumes the GP always gets 20% of profits; 0.6 ignores the catch-up.",
+      "calc": true
+    },
+    {
+      "id": "q-20261213-18",
+      "topic": "pe",
+      "tag": "Growth equity",
+      "level": 2,
+      "q": "Compared with a leveraged buyout, a typical growth equity investment:",
+      "options": ["Takes a minority stake in a fast-growing company using little or no debt", "Takes control of a mature company and finances most of the price with debt", "Funds a pre-revenue start-up with staged capital", "Buys the senior secured loans of a distressed company"],
+      "answer": 0,
+      "explain": "**Growth equity** sits between venture capital and buyouts: proven, often profitable companies that need capital to expand, typically with **minority** stakes and **little leverage**, so returns come from revenue growth. Control plus heavy debt describes an LBO; pre-revenue funding is venture capital.",
+      "calc": false
+    },
+    {
+      "id": "q-20261213-19",
+      "topic": "ethics",
+      "tag": "Partnership",
+      "level": 2,
+      "q": "An allocator discovers that a manager's quarterly report contained a valuation error that slightly flattered returns. Which response best reflects the Partnership principle?",
+      "options": ["Raise the issue openly with the manager and work together on a correction and on preventing a repeat", "Quietly reduce the allocation without discussing it, to avoid confrontation", "Use the error as leverage to demand a fee cut unrelated to the issue", "Ignore it because the error was small and favourable to the allocator's reported results"],
+      "answer": 0,
+      "explain": "**Partnership** favours honest dialogue and mutual success over exploiting an advantage: the issue is raised directly and solved together. Using the error as bargaining power is the tempting wrong answer: it turns a shared problem into leverage instead of fixing it.",
+      "calc": false
+    },
+    {
+      "id": "q-20261213-20",
+      "topic": "digital",
+      "tag": "Valuation",
+      "level": 2,
+      "q": "According to Metcalfe's law, if the number of active users of a crypto network rises by 30%, the network's value should rise by about:",
+      "options": ["69%", "30%", "60%", "14%"],
+      "answer": 0,
+      "explain": "Value ∝ $n^2$, so the value multiplies by $1.3^2 = 1.69$: an increase of **69%**. The trap 60% doubles the 30% linearly instead of squaring the growth factor; 30% assumes value proportional to users.",
+      "calc": true
+    }
+  ],
+  "cards": [
+    {"id": "c-20261213-01", "topic": "intro", "front": "Factor loading (factor exposure)", "back": "The sensitivity of an asset's return to a given factor: the coefficient (beta) on that factor in a factor regression.", "hint": "Loading = how much of the factor the asset carries."},
+    {"id": "c-20261213-02", "topic": "intro", "front": "Systematic vs. idiosyncratic risk", "back": "Systematic risk comes from common factors and cannot be diversified away; idiosyncratic (specific) risk is unique to one asset and shrinks as more assets are added.", "hint": "Only systematic risk should earn a premium."},
+    {"id": "c-20261213-03", "topic": "intro", "front": "R² (coefficient of determination)", "back": "The share of a return series' variance explained by the factors in a regression. In a single-factor model it equals $\\beta^2\\sigma_m^2/\\sigma_i^2$.", "hint": "High R² = mostly beta; low R² = mostly specific."},
+    {"id": "c-20261213-04", "topic": "intro", "front": "Returns-based style analysis", "back": "Infers a fund's effective asset-class or factor exposures by regressing its returns on index returns, without seeing its holdings.", "hint": "Style from returns, not from positions."},
+    {"id": "c-20261213-05", "topic": "intro", "front": "Momentum factor", "back": "The return of recent winners minus recent losers (typically over the past 12 months excluding the last month); a common addition to market, size and value factors."},
+    {"id": "c-20261213-06", "topic": "intro", "front": "Limit of diversification", "back": "As the number of equally weighted assets grows, portfolio variance falls toward the average covariance between them, a floor that diversification cannot remove.", "hint": "Specific risk goes to zero; covariance stays."},
+    {"id": "c-20261213-07", "topic": "digital", "front": "Metcalfe’s law", "back": "A network's value is proportional to the square of its number of users, because the number of possible connections grows roughly with $n^2$.", "hint": "30% more users → about 69% more value."},
+    {"id": "c-20261213-08", "topic": "pd", "front": "Default–recovery correlation", "back": "Recovery rates tend to be lower when default rates are high (in recessions), so credit losses concentrate in bad times more than independent averages suggest."},
+    {"id": "c-20261213-09", "topic": "real", "front": "Tranche thickness", "back": "The size of a tranche as a share of the pool (detachment point minus attachment point). Thin tranches go from untouched to wiped out over a narrow range of losses.", "hint": "Thin tranche = cliff-like losses."},
+    {"id": "c-20261213-10", "topic": "pd", "front": "Bank retreat from middle-market lending", "back": "Post-2008 capital and regulatory rules made leveraged middle-market loans costlier for banks to hold, opening space for non-bank direct lenders and private credit funds."},
+    {"id": "c-20261213-11", "topic": "pd", "front": "Risky debt as riskless debt minus a put", "back": "In the Merton model, the value of risky debt equals the present value of its face value at the risk-free rate minus a put option on the firm's assets struck at that face value.", "hint": "Lenders have effectively sold a put to the shareholders."}
+  ],
+  "formulas": [
+    {"id": "f-factor-var", "topic": "intro", "name": "Single-factor variance decomposition", "tex": "\\sigma_i^2 = \\beta_i^2\\,\\sigma_m^2 + \\sigma_{\\varepsilon}^2", "vars": "$\\beta_i$ factor beta, $\\sigma_m$ factor volatility, $\\sigma_\\varepsilon$ idiosyncratic volatility", "note": "$R^2 = \\beta_i^2\\sigma_m^2 / \\sigma_i^2$. Subtract variances, never volatilities."},
+    {"id": "f-ew-var", "topic": "intro", "name": "Equally weighted portfolio variance", "tex": "\\sigma_p^2 = \\frac{1}{N}\\,\\bar{\\sigma}^2 + \\frac{N-1}{N}\\,\\overline{\\text{cov}}", "vars": "$N$ number of assets, $\\bar{\\sigma}^2$ average variance, $\\overline{\\text{cov}}$ average pairwise covariance", "note": "As $N \\to \\infty$, variance tends to the average covariance."},
+    {"id": "f-multifactor", "topic": "intro", "name": "Multifactor expected return", "tex": "E(R_i) = R_f + \\sum_k \\beta_{i,k}\\,\\lambda_k", "vars": "$\\beta_{i,k}$ loading on factor $k$, $\\lambda_k$ factor risk premium"}
+  ]
+}
