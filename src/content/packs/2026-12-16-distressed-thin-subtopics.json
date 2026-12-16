@@ -1,0 +1,612 @@
+{
+  "id": "2026-12-16-distressed-thin-subtopics",
+  "added": "2026-12-16",
+  "title": "Targeted review: distressed debt, bankruptcy and thin subtopics",
+  "fiches": [
+    {
+      "id": "pd-distressed-bankruptcy",
+      "topic": "pd",
+      "title": "Distressed Debt, Bankruptcy and Recovery",
+      "subtitle": "Who gets paid in a restructuring, how to find the fulcrum security and where a distressed investor’s return comes from.",
+      "minutes": 8,
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Distressed investors buy the debt of companies that are in default or close to it. The purchase price is far below face value, so the return depends on three questions: **what is the company worth, who is paid first, and how long will it take?**"
+        },
+        {
+          "t": "h",
+          "text": "Ways to resolve distress"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Route",
+            "What happens",
+            "Main advantage",
+            "Main drawback"
+          ],
+          "rows": [
+            [
+              "Distressed exchange",
+              "Creditors swap old debt for new securities out of court",
+              "Fast and cheap",
+              "Holdouts can refuse"
+            ],
+            [
+              "Prepackaged Chapter 11",
+              "Creditors approve the plan before the filing",
+              "Short court process that binds holdouts",
+              "Needs agreement in advance"
+            ],
+            [
+              "Chapter 11",
+              "Reorganization under court protection while the business runs",
+              "Automatic stay and DIP financing",
+              "Slow, with high legal costs"
+            ],
+            [
+              "Chapter 7",
+              "A trustee sells the assets and distributes the cash",
+              "Clear end to the process",
+              "Going-concern value is lost"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Key steps in Chapter 11"
+        },
+        {
+          "t": "list",
+          "ordered": true,
+          "items": [
+            "**Filing and automatic stay**: creditors must stop collecting and cannot seize collateral without court permission.",
+            "**DIP financing**: new lending keeps the business running and normally ranks ahead of existing claims.",
+            "**Valuation and plan**: the plan of reorganization states what each class receives in cash, new debt or new equity.",
+            "**Vote and confirmation**: creditor classes vote. The court can impose the plan on a dissenting class (**cram-down**) if legal tests are met.",
+            "**Emergence**: old shares are often cancelled and the fulcrum class commonly becomes the new owner."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "The recovery waterfall"
+        },
+        {
+          "t": "p",
+          "text": "Under the **absolute priority rule**, each class is paid in full before the next one receives anything. Move down the list until the value runs out: the class where it runs out is the **fulcrum security**."
+        },
+        {
+          "t": "formula",
+          "label": "Recovery rate of a class",
+          "tex": "RR_k = \\min\\!\\left(1,\\ \\frac{\\max(0,\\ V - \\text{senior claims})}{\\text{claim}_k}\\right)",
+          "note": "$V$ is the value available for distribution; senior claims include the DIP loan."
+        },
+        {
+          "t": "example",
+          "title": "Finding the fulcrum",
+          "lines": [
+            "Claims: DIP loan USD 50 million, senior secured USD 250 million, senior unsecured USD 300 million, subordinated USD 100 million.",
+            "Enterprise value at emergence: USD 450 million.",
+            "DIP and secured lenders take 50 + 250 = USD 300 million and are paid in full.",
+            "USD 150 million is left for USD 300 million of unsecured claims: recovery = 50%. This class is the fulcrum.",
+            "Subordinated debt and old equity receive nothing."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "From recovery to return"
+        },
+        {
+          "t": "formula",
+          "label": "Annualized return (no interim cash flows)",
+          "tex": "IRR = \\left(\\frac{\\text{recovery}}{\\text{purchase price}}\\right)^{1/T} - 1",
+          "note": "Both amounts are in % of face value; $T$ is the holding period in years."
+        },
+        {
+          "t": "p",
+          "text": "Suppose a fund buys the unsecured bonds above at 36% of face and the company emerges after 1.5 years. The result is very sensitive to enterprise value:"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Enterprise value",
+            "Unsecured recovery",
+            "Subordinated recovery",
+            "Annualized return on the unsecured bonds"
+          ],
+          "rows": [
+            [
+              "USD 350 million",
+              "16.7%",
+              "0.0%",
+              "−40.2%"
+            ],
+            [
+              "USD 450 million",
+              "50.0%",
+              "0.0%",
+              "24.5%"
+            ],
+            [
+              "USD 550 million",
+              "83.3%",
+              "0.0%",
+              "75.0%"
+            ],
+            [
+              "USD 650 million",
+              "100.0%",
+              "50.0%",
+              "97.6%"
+            ]
+          ]
+        },
+        {
+          "t": "tip",
+          "text": "Time matters as much as price. With a 50% recovery, the 36% purchase price earns about 24.5% per year over 1.5 years, but only about 11.6% per year over three years."
+        },
+        {
+          "t": "h",
+          "text": "Active and passive investors"
+        },
+        {
+          "t": "list",
+          "items": [
+            "**Active, control**: buy the fulcrum security, convert it into equity and run the company (**loan-to-own**). Similar to private equity.",
+            "**Active, non-control**: hold a blocking position or join the creditors’ committee to influence the plan.",
+            "**Passive**: buy debt judged to be mispriced and wait, without trying to steer the process."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Main risks"
+        },
+        {
+          "t": "list",
+          "items": [
+            "**Valuation risk**: a small error in enterprise value has a large effect on the fulcrum class.",
+            "**Timing risk**: delays lower the IRR and add legal costs.",
+            "**Legal risk**: a court can challenge liens or claims, and outcomes can deviate from strict priority.",
+            "**Systematic risk**: in a recession defaults rise and recoveries fall together."
+          ]
+        },
+        {
+          "t": "trap",
+          "text": "The fulcrum security is not automatically the most junior or the most senior debt. It is the **class where value runs out**, and it changes if the enterprise value estimate changes: in the table, it moves from the unsecured bonds to the subordinated debt at USD 650 million."
+        },
+        {
+          "t": "recap",
+          "text": "List the claims in order, deduct from enterprise value, and find where it runs out. Divide recovery by the price paid, then annualize. Price, priority and time drive the return."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-20261216-01",
+      "topic": "pd",
+      "tag": "Distressed debt",
+      "level": 3,
+      "q": "A distressed fund buys senior unsecured bonds at 30% of face value. Two years later the company leaves Chapter 11 with an enterprise value of USD 400 million. Claims are: DIP loan USD 40 million, senior secured debt USD 200 million and senior unsecured bonds USD 400 million. Ignoring coupons and assuming absolute priority, the fund's annualized return is closest to:",
+      "options": [
+        "15.5%",
+        "29.1%",
+        "33.3%",
+        "16.7%"
+      ],
+      "answer": 0,
+      "explain": "Value left for the unsecured class = 400 − 40 − 200 = USD 160 million, a recovery of 160/400 = 40% of face. Annualized return = $(40/30)^{1/2} - 1 \\approx$ **15.5%**. The trap 29.1% forgets that the DIP loan is repaid first (recovery of 50%); 33.3% is the total two-year return, not the annual one.",
+      "calc": true
+    },
+    {
+      "id": "q-20261216-02",
+      "topic": "pd",
+      "tag": "Distressed debt",
+      "level": 3,
+      "q": "A fund buys 60% of the fulcrum bonds of a bankrupt company at 45% of face value. The whole class has a face value of USD 200 million. Under the plan, the class receives 90% of the new equity, and the reorganized equity is worth USD 150 million. The value of the fund's shares as a multiple of its cost is closest to:",
+      "options": [
+        "1.50x",
+        "1.67x",
+        "2.50x",
+        "0.68x"
+      ],
+      "answer": 0,
+      "explain": "Cost = 60% × 200 × 45% = USD 54 million. Shares received = 60% × 90% × 150 = USD 81 million. Multiple = 81/54 = **1.50x**. The trap 1.67x assumes the class receives all of the new equity; 0.68x divides by the face value (USD 120 million) instead of the price actually paid.",
+      "calc": true
+    },
+    {
+      "id": "q-20261216-03",
+      "topic": "pd",
+      "tag": "Bankruptcy",
+      "level": 1,
+      "q": "When a company files for Chapter 11, the “automatic stay” immediately:",
+      "options": [
+        "Stops creditors from collecting debts or seizing collateral without court permission",
+        "Cancels the company's subordinated debt",
+        "Converts the fulcrum security into new equity",
+        "Replaces the company's management with a court-appointed trustee"
+      ],
+      "answer": 0,
+      "explain": "The automatic stay **freezes collection and foreclosure**, which gives the company time to operate and negotiate a plan. Conversion of debt into equity may come later, but only through a confirmed plan. Existing management normally remains in place as debtor in possession.",
+      "calc": false
+    },
+    {
+      "id": "q-20261216-04",
+      "topic": "real",
+      "tag": "Land",
+      "level": 3,
+      "q": "A developer owns land on which it can build an office for a fixed cost of USD 120 million. A completed office is worth USD 120 million today and will be worth either USD 160 million or USD 90 million in one year. The decision to build can be made in one year, the riskless rate is 0% and the land earns no income. Using a one-period binomial model, the value of the land is closest to:",
+      "options": [
+        "USD 17.1 million",
+        "USD 20.0 million",
+        "USD 40.0 million",
+        "USD 0"
+      ],
+      "answer": 0,
+      "explain": "Risk-neutral probability of the up state = (120 − 90)/(160 − 90) = 0.4286. The option pays 160 − 120 = 40 if prices rise and 0 otherwise, so value = 0.4286 × 40 ≈ **USD 17.1 million**. The trap USD 20.0 million gives each state a 50% probability; USD 0 is only the value of building immediately and ignores the option to wait.",
+      "calc": true
+    },
+    {
+      "id": "q-20261216-05",
+      "topic": "real",
+      "tag": "Natural resources",
+      "level": 2,
+      "q": "A timberland investment consists of 70% standing timber and 30% land by value. Over the year, timber volume grows by 4%, timber prices fall by 2% and the land appreciates by 3%. With no harvest and no costs, the total return is closest to:",
+      "options": [
+        "2.2%",
+        "3.7%",
+        "1.3%",
+        "5.0%"
+      ],
+      "answer": 0,
+      "explain": "Timber value changes by 1.04 × 0.98 − 1 = 1.92%. Total return = 0.70 × 1.92% + 0.30 × 3% = 1.34% + 0.90% ≈ **2.2%**. The trap 3.7% counts biological growth but forgets the fall in timber prices; 1.3% leaves out the land.",
+      "calc": true
+    },
+    {
+      "id": "q-20261216-06",
+      "topic": "real",
+      "tag": "Infrastructure",
+      "level": 2,
+      "q": "A regulated water utility has a regulated asset base (RAB) of USD 800 million and an allowed return of 6%. Operating costs of USD 90 million and depreciation of USD 40 million are fully passed through to tariffs. Its allowed annual revenue is:",
+      "options": [
+        "USD 178 million",
+        "USD 138 million",
+        "USD 130 million",
+        "USD 48 million"
+      ],
+      "answer": 0,
+      "explain": "Allowed revenue = return on RAB + operating costs + depreciation = 0.06 × 800 + 90 + 40 = **USD 178 million**. The trap USD 138 million omits depreciation, which returns the invested capital to the owner. USD 48 million is only the return component. If the regulator cuts the allowed return, revenue falls: this is regulatory risk.",
+      "calc": true
+    },
+    {
+      "id": "q-20261216-07",
+      "topic": "real",
+      "tag": "Portfolio role",
+      "level": 2,
+      "q": "Commodity futures are often bought to diversify equities, yet broad commodity indices fell sharply together with equities in the second half of 2008. The best explanation is that:",
+      "options": [
+        "A global recession shock cut demand for raw materials at the same time as it cut corporate profits",
+        "Commodity futures stop earning collateral yield during a recession",
+        "Commodity prices are appraisal-based and therefore follow equities with a lag",
+        "Unexpected inflation rose sharply and hurt both asset classes"
+      ],
+      "answer": 0,
+      "explain": "Diversification depends on the **type of shock**. A supply or inflation shock tends to lift commodities and hurt equities, but a collapse in global demand hurts both. The inflation option is the tempting one, but unexpected inflation usually supports commodity prices. Futures prices are market-based, not appraised.",
+      "calc": false
+    },
+    {
+      "id": "q-20261216-08",
+      "topic": "hf",
+      "tag": "Fixed income arbitrage",
+      "level": 2,
+      "q": "A fund expects the yield curve to steepen. It buys USD 100 million of 5-year notes (modified duration 4.5) and shorts 10-year notes (modified duration 8.1). Both trade at par. To be neutral to a small parallel shift in yields, it should short approximately:",
+      "options": [
+        "USD 55.6 million",
+        "USD 180.0 million",
+        "USD 100.0 million",
+        "USD 44.4 million"
+      ],
+      "answer": 0,
+      "explain": "Dollar durations must match: short amount = 100 × 4.5/8.1 ≈ **USD 55.6 million**. The longer bond is more rate-sensitive, so less of it is needed. The trap USD 180.0 million inverts the ratio. Equal amounts of USD 100 million would leave the fund net short duration.",
+      "calc": true
+    },
+    {
+      "id": "q-20261216-09",
+      "topic": "hf",
+      "tag": "Macro",
+      "level": 2,
+      "q": "A macro fund borrows for one year in a currency with a 1% interest rate and invests the proceeds at 7% in a high-yielding currency. Over the year, the high-yielding currency loses 4% against the funding currency. The trade's profit, as a percentage of the amount borrowed, is closest to:",
+      "options": [
+        "1.7%",
+        "6.0%",
+        "2.7%",
+        "10.0%"
+      ],
+      "answer": 0,
+      "explain": "The investment grows to 1.07 × 0.96 = 1.0272 in funding currency. Repaying 1.01 leaves 0.0172, or about **1.7%**. The trap 6.0% is the interest differential alone, earned only if the exchange rate does not move; 2.7% forgets the cost of borrowing.",
+      "calc": true
+    },
+    {
+      "id": "q-20261216-10",
+      "topic": "hf",
+      "tag": "Volatility",
+      "level": 3,
+      "q": "A dispersion trade sells volatility on an equity index and buys volatility on the individual stocks in that index. It earns the most when, over the life of the trade:",
+      "options": [
+        "Stocks move a lot individually, but realized correlation between them is low",
+        "Stocks move a lot and all in the same direction",
+        "All stocks and the index stay almost unchanged",
+        "Realized correlation between the stocks rises toward one"
+      ],
+      "answer": 0,
+      "explain": "The trade is effectively **short correlation**. With large but offsetting stock moves, the long single-stock volatility pays off while the index stays calm. If correlation rises, as it does in a crash, index volatility jumps and the short index leg loses heavily: that is the main risk.",
+      "calc": false
+    },
+    {
+      "id": "q-20261216-11",
+      "topic": "intro",
+      "tag": "Alpha vs beta",
+      "level": 3,
+      "q": "A fund returned 8% with a volatility of 12%. The market returned 10% with a volatility of 16%, and the correlation between them is 0.5. The risk-free rate is 3%. The fund's ex post (Jensen's) alpha is closest to:",
+      "options": [
+        "2.4%",
+        "1.5%",
+        "0.3%",
+        "−2.0%"
+      ],
+      "answer": 0,
+      "explain": "First find beta = $0.5 \\times 12/16 = 0.375$. Alpha = 8% − 3% − 0.375 × (10% − 3%) = 5% − 2.625% ≈ **2.4%**. The trap 1.5% uses the correlation as if it were beta; −2.0% just compares the two returns and ignores risk.",
+      "calc": true
+    },
+    {
+      "id": "q-20261216-12",
+      "topic": "intro",
+      "tag": "Structures",
+      "level": 2,
+      "q": "A semi-liquid private credit fund limits redemptions to 5% of NAV per quarter and fills requests pro rata when the limit is exceeded. This quarter, requests total 12% of NAV. An investor who asked to redeem USD 2.0 million will receive approximately:",
+      "options": [
+        "USD 0.83 million",
+        "USD 0.10 million",
+        "USD 1.17 million",
+        "USD 2.00 million"
+      ],
+      "answer": 0,
+      "explain": "Each request is filled at 5%/12% = 41.7%, so the investor receives 0.417 × 2.0 ≈ **USD 0.83 million**. The other USD 1.17 million stays invested. The trap USD 0.10 million applies the 5% limit to the investor's own request; the limit applies to the fund's NAV. The cap protects remaining investors from forced sales of illiquid loans.",
+      "calc": true
+    },
+    {
+      "id": "q-20261216-13",
+      "topic": "intro",
+      "tag": "Risk measures",
+      "level": 2,
+      "q": "The five worst monthly returns in a 100-month sample are −12%, −9%, −8%, −7% and −6%. Using the average of the worst 5% of outcomes, the fund's 95% conditional VaR (expressed as a loss) is:",
+      "options": [
+        "8.4%",
+        "6.0%",
+        "12.0%",
+        "8.0%"
+      ],
+      "answer": 0,
+      "explain": "The worst 5% of 100 observations are these five months. Their average loss is (12 + 9 + 8 + 7 + 6)/5 = 42/5 = **8.4%**. The trap 6.0% is the cutoff of the tail, which is closer to VaR: it says where the tail begins, not how bad losses are inside it. 8.0% is the median and 12.0% the maximum.",
+      "calc": true
+    },
+    {
+      "id": "q-20261216-14",
+      "topic": "intro",
+      "tag": "Definition",
+      "level": 1,
+      "q": "A hedge fund aims to earn cash plus 4% per year whatever equity markets do. This type of target is best described as:",
+      "options": [
+        "An absolute return standard",
+        "A relative return standard",
+        "A peer-group benchmark",
+        "A tracking error target"
+      ],
+      "answer": 0,
+      "explain": "An **absolute return standard** judges performance against zero, cash or a fixed spread over cash. A relative return standard, the tempting alternative, compares the fund with a market index: losing 10% when the index loses 15% would then count as a success.",
+      "calc": false
+    },
+    {
+      "id": "q-20261216-15",
+      "topic": "pe",
+      "tag": "Fund structure",
+      "level": 2,
+      "q": "An LP has committed USD 20 million to a USD 400 million PE fund. To date, 35% of commitments have been called. The GP now calls, pro rata from all LPs, USD 48 million for a new investment and USD 2 million for fees and expenses charged against commitments. After this call, the LP's unfunded commitment is:",
+      "options": [
+        "USD 10.5 million",
+        "USD 13.0 million",
+        "USD 17.5 million",
+        "USD 9.5 million"
+      ],
+      "answer": 0,
+      "explain": "The LP's share of the fund is 20/400 = 5%. Already called: 35% × 20 = USD 7.0 million. New call: 5% × (48 + 2) = USD 2.5 million. Unfunded = 20 − 7.0 − 2.5 = **USD 10.5 million**. The trap USD 13.0 million is the position before the new call; USD 9.5 million is the amount already paid in.",
+      "calc": true
+    },
+    {
+      "id": "q-20261216-16",
+      "topic": "pe",
+      "tag": "Growth equity",
+      "level": 3,
+      "q": "A growth fund buys a 20% stake from an existing shareholder when the company has revenue of USD 50 million and is valued at 4.0x revenue. Revenue grows by 30% per year for three years, and the fund exits at 3.0x revenue. With no debt, cash or dilution, the fund's IRR is closest to:",
+      "options": [
+        "18.1%",
+        "30.0%",
+        "21.6%",
+        "−9.1%"
+      ],
+      "answer": 0,
+      "explain": "Cost = 20% × 4.0 × 50 = USD 40 million. Exit revenue = $50 \\times 1.3^3 = 109.85$, so proceeds = 20% × 3.0 × 109.85 ≈ USD 65.9 million. IRR = $(65.9/40)^{1/3} - 1 \\approx$ **18.1%**. The trap 30.0% assumes the multiple is unchanged: multiple contraction costs the fund about 12 points a year here.",
+      "calc": true
+    },
+    {
+      "id": "q-20261216-17",
+      "topic": "ethics",
+      "tag": "Partnership",
+      "level": 2,
+      "q": "A large institution has a signed commitment to a small private equity fund. Knowing that the GP needs cash to close a deal, it threatens to ignore a valid capital call unless its management fee is halved. Judged by the Partnership principle, this behaviour is:",
+      "options": [
+        "Inappropriate, because it exploits bargaining power instead of honouring agreed terms and negotiating in good faith",
+        "Appropriate, because an LP must use every available means to lower its costs",
+        "Appropriate, provided the fee saving is passed on to the institution's beneficiaries",
+        "Inappropriate, because LPs may never negotiate management fees"
+      ],
+      "answer": 0,
+      "explain": "Partnership means treating counterparties fairly and **not abusing an advantage in power or information**. The tempting answer is that beneficiaries gain, but a duty to clients does not justify breaking an agreement. Fee negotiation itself is perfectly legitimate, ideally before committing.",
+      "calc": false
+    },
+    {
+      "id": "q-20261216-18",
+      "topic": "ethics",
+      "tag": "Ethics & stakeholders",
+      "level": 2,
+      "q": "A buyout GP plans to close a factory of a portfolio company as part of a restructuring that it believes is needed for the company to survive. Which approach best reflects an ethical treatment of stakeholders?",
+      "options": [
+        "Pursue the plan that serves the LPs while weighing, disclosing and reducing the harm to employees and the local community",
+        "Cancel the closure, because the interests of employees always come before those of LPs",
+        "Proceed without consultation, because the GP has no reason to consider anyone except its LPs",
+        "Delay telling LPs about the closure until the exit, to avoid reputational questions"
+      ],
+      "answer": 0,
+      "explain": "The GP's duty is to its LPs, but ethical practice also asks it to **consider who else is affected** and to limit avoidable harm. The tempting answer is that only LPs count; duties to clients come first, but they do not make other stakeholders irrelevant. Hiding the closure from LPs would breach transparency.",
+      "calc": false
+    },
+    {
+      "id": "q-20261216-19",
+      "topic": "digital",
+      "tag": "Consensus",
+      "level": 3,
+      "q": "A proof-of-stake token pays a gross staking reward of 5% per year in new tokens. The validator keeps 10% of the rewards as commission, and the total token supply grows by 3% per year. The annual increase in a delegator's share of the total supply is closest to:",
+      "options": [
+        "1.5%",
+        "1.9%",
+        "4.5%",
+        "5.0%"
+      ],
+      "answer": 0,
+      "explain": "Net reward = 5% × (1 − 10%) = 4.5%. Change in share of supply = 1.045/1.03 − 1 ≈ **1.5%**. The trap 1.9% forgets the validator's commission; 4.5% ignores dilution from new tokens. Part of a staking yield simply offsets inflation in the supply, and the token's price risk comes on top.",
+      "calc": true
+    },
+    {
+      "id": "q-20261216-20",
+      "topic": "digital",
+      "tag": "Bitcoin",
+      "level": 2,
+      "q": "Two exchange-traded products give exposure to bitcoin: one holds bitcoin directly, the other holds rolling short-dated bitcoin futures. If the futures curve stays in steep contango and the spot price ends the year unchanged, then before fees:",
+      "options": [
+        "The futures-based product underperforms, because of negative roll yield",
+        "The spot product underperforms, because it pays the roll cost",
+        "The two products earn the same return, because the spot price is unchanged",
+        "The futures-based product outperforms, because contango signals rising prices"
+      ],
+      "answer": 0,
+      "explain": "In contango the fund holds futures priced above spot, and they **converge down to spot**, so the roll yield is negative. Holding the coins avoids this cost, though it involves custody. The tempting mistake is to read contango as a forecast of gains: with spot unchanged, the long futures position loses.",
+      "calc": false
+    }
+  ],
+  "cards": [
+    {
+      "id": "c-20261216-01",
+      "topic": "pd",
+      "front": "Automatic stay",
+      "back": "A court-ordered freeze, triggered by a bankruptcy filing, that stops creditors from collecting debts or seizing collateral without permission.",
+      "hint": "Everyone “stays” where they are."
+    },
+    {
+      "id": "c-20261216-02",
+      "topic": "pd",
+      "front": "Plan of reorganization",
+      "back": "The document that sets out what each class of creditors and shareholders receives when a company leaves Chapter 11. Creditor classes vote on it and the court confirms it.",
+      "hint": "The plan decides who gets paid in cash, new debt or new equity."
+    },
+    {
+      "id": "c-20261216-03",
+      "topic": "pd",
+      "front": "Distressed exchange",
+      "back": "An out-of-court offer in which creditors swap existing debt for new securities worth less than the original promise, to avoid a bankruptcy filing. Rating agencies usually treat it as a default.",
+      "hint": "Cheaper than court, but holdouts can block it."
+    },
+    {
+      "id": "c-20261216-04",
+      "topic": "pd",
+      "front": "Holdout problem",
+      "back": "When some creditors refuse an out-of-court restructuring, hoping to be repaid in full while others accept a loss. Chapter 11 can bind a dissenting minority.",
+      "hint": "Why a good deal for the group can still fail."
+    },
+    {
+      "id": "c-20261216-05",
+      "topic": "hf",
+      "front": "Duration-neutral trade",
+      "back": "A long–short bond position sized so that the dollar durations of the two legs are equal, leaving exposure to the spread or curve shape rather than to parallel rate moves.",
+      "hint": "More of the short bond, less of the long one."
+    },
+    {
+      "id": "c-20261216-06",
+      "topic": "hf",
+      "front": "Dispersion trade",
+      "back": "Selling index volatility and buying volatility on the individual stocks. It profits when stocks move independently and loses when correlations jump.",
+      "hint": "Short correlation."
+    },
+    {
+      "id": "c-20261216-07",
+      "topic": "real",
+      "front": "Regulated asset base (RAB)",
+      "back": "The value of a regulated utility’s invested capital, on which the regulator sets an allowed return. Allowed revenue also covers operating costs and depreciation.",
+      "hint": "Return on RAB + opex + depreciation."
+    },
+    {
+      "id": "c-20261216-08",
+      "topic": "intro",
+      "front": "Absolute return standard",
+      "back": "Judging performance against zero, cash or a fixed spread over cash, rather than against a market index (a relative return standard).",
+      "hint": "“Did I make money?” versus “Did I beat the index?”"
+    },
+    {
+      "id": "c-20261216-09",
+      "topic": "intro",
+      "front": "Interval fund",
+      "back": "A registered fund that offers to buy back a limited percentage of its shares at set intervals, such as 5% each quarter. Excess requests are usually filled pro rata.",
+      "hint": "A door that opens on schedule, and only partway."
+    },
+    {
+      "id": "c-20261216-10",
+      "topic": "pe",
+      "front": "Multiple expansion vs. contraction",
+      "back": "A change between the entry and exit valuation multiple. Expansion adds to return; contraction reduces it even when the company’s revenue or earnings grow.",
+      "hint": "Growth × multiple = exit value."
+    },
+    {
+      "id": "c-20261216-11",
+      "topic": "digital",
+      "front": "Hot wallet",
+      "back": "A crypto wallet whose private keys are held on a device connected to the internet. It allows fast transactions but is more exposed to hacking than cold storage.",
+      "hint": "Hot = online and handy; cold = offline and safer."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "f-distressed-irr",
+      "topic": "pd",
+      "name": "Distressed debt return",
+      "tex": "IRR = \\left(\\frac{\\text{recovery}}{\\text{purchase price}}\\right)^{1/T} - 1",
+      "vars": "recovery and purchase price in % of face value, $T$ holding period in years",
+      "note": "Assumes no interim coupons. Deduct the DIP loan and senior claims before computing recovery."
+    },
+    {
+      "id": "f-duration-hedge",
+      "topic": "hf",
+      "name": "Duration-neutral hedge",
+      "tex": "V_{short} = V_{long} \\times \\frac{D_{long}}{D_{short}}",
+      "vars": "$V$ market value of each leg, $D$ modified duration",
+      "note": "Protects against small parallel shifts only, not against changes in curve shape."
+    },
+    {
+      "id": "f-carry-trade",
+      "topic": "hf",
+      "name": "Currency carry trade profit",
+      "tex": "\\pi = (1 + r_H)(1 + \\Delta s) - (1 + r_L)",
+      "vars": "$r_H$ investment rate, $r_L$ funding rate, $\\Delta s$ change in the value of the high-yielding currency",
+      "note": "Per unit borrowed. Approximately the interest differential plus the currency change."
+    }
+  ]
+}
